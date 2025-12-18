@@ -1,34 +1,30 @@
-/* Base Styles */
+/* Navbar Container */
 .navbar-container {
   background: white;
+  border-bottom: 1px solid #eaeaea;
   padding: 1rem 0;
 }
 
+/* Wrapper for centering */
 .navbar-wrapper {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 1rem;
 }
 
+/* Flex layout for all items in one line */
 .navbar-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
 
+/* Logo styles */
 .logo-link {
   display: flex;
   align-items: center;
   gap: 0.5rem;
   text-decoration: none;
-}
-
-.NavLeft {
-  display: flex;
-  align-items: center;
-  text-align: center;
-  position: relative;
-  gap: 5px;
 }
 
 .logo-text {
@@ -42,66 +38,53 @@
   color: #666;
 }
 
+/* Navigation links - always visible */
 .desktop-nav {
   display: flex;
   gap: 2rem;
 }
 
 .nav-link {
-  color: #808080;
+  color: #333;
   text-decoration: none;
   font-weight: 500;
+  white-space: nowrap; /* Prevent text wrapping */
 }
 
-.mobile-menu-button {
-  display: none;
-  background: none;
-  border: none;
-  cursor: pointer;
-  padding: 0.5rem;
+.nav-link:hover {
+  color: #0070f3;
 }
 
-.mobile-menu-icon {
-  width: 24px;
-  height: 24px;
-  color: #333;
-}
-
-.mobile-nav {
-  /* display: none; */
-  position: absolute;
-  top: 0;
-}
-
+/* Mobile responsiveness - just shrink */
 @media (max-width: 768px) {
+  .navbar-wrapper {
+    padding: 0 0.5rem;
+  }
+  
+  .logo-text {
+    font-size: 1.2rem;
+  }
+  
   .desktop-nav {
-    display: none;
+    gap: 1rem;
   }
   
-  .mobile-menu-button {
-    display: block;
+  .nav-link {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo-badge {
+    display: none; /* Hide badge on very small screens */
   }
   
-  .mobile-nav {
-    display: block;
-    margin-top: 1rem;
-    border-top: 1px solid #eaeaea;
-    padding-top: 1rem;
+  .desktop-nav {
+    gap: 0.75rem;
   }
   
-  .mobile-nav-inner {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-  }
-  
-  .mobile-nav-link {
-    color: #333;
-    text-decoration: none;
-    padding: 0.5rem 0;
-  }
-  
-  .mobile-nav-link:hover {
-    color: #0070f3;
+  .nav-link {
+    font-size: 0.85rem;
+    padding: 0.25rem;
   }
 }
