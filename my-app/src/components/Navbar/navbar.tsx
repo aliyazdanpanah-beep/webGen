@@ -24,7 +24,7 @@ const Navbar = () => {
           <div className="desktop-nav">
             {Nav.map((item) => (
               <Link key={item.href} href={item.href} className="nav-link">
-                {item.title}
+                <div className="NavText"> {item.title} </div>
               </Link>
             ))}
           </div>

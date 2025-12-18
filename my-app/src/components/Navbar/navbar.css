@@ -45,6 +45,17 @@
   white-space: nowrap; /* Prevent text wrapping */
 }
 
+.nav-link:nth-child(4) .NavText {
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 15px;
+  background-color: #1C1C1C;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 /* Mobile responsiveness - just shrink */
 @media (max-width: 768px) {
   .navbar-wrapper {
@@ -52,7 +63,7 @@
   }
   
   .logo-text {
-    font-size: 1.2rem;
+    font-size: 16px;
   }
   
   .desktop-nav {
