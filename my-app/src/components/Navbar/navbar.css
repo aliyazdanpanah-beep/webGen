@@ -18,18 +18,24 @@
   justify-content: space-between;
 }
 
-/* Logo styles */
+/* Logo styles - Clean version */
 .logo-link {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
   text-decoration: none;
 }
 
 .logo-text {
-  font-size: 1.5rem;
-  font-weight: bold;
-  color: #000;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: 0.3px;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.logo-link:hover .logo-text {
+  color: #2563eb;
 }
 
 /* Navigation links - always visible */
