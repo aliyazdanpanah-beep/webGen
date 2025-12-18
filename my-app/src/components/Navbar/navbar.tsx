@@ -1,27 +1,33 @@
-import './navbar.css'
+import Link from "next/link";
+import "./navbar.css";
 
 const Navbar = () => {
   const Nav = [
     {
       title: "Home",
-      href: "/"
+      href: "/",
     },
     {
       title: "About",
-      href: "/about"
+      href: "/about",
     },
     {
       title: "Service",
-      href: "/service"
+      href: "/service",
     },
     {
       title: "Get Touch",
-      href: "/tuch"
-    }
-  ] 
+      href: "/tuch",
+    },
+  ];
 
   return (
-    <div className='NavWrapper'>
+    <div className="NavWrapper">
+      {Nav.map((item) => (
+        <Link href={item.href}> {item.title} </Link>
+      ))}
     </div>
-  )
-}
+  );
+};
+
+export default Navbar;
