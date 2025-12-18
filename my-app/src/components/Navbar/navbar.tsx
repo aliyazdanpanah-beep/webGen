@@ -6,7 +6,7 @@ const Navbar = () => {
     { title: "Home", href: "/" },
     { title: "About", href: "/about" },
     { title: "Service", href: "/service" },
-    { title: "Get Touch", href: "/touch" },
+    { title: "Get Touch", href: "/tuch" },
   ];
 
   return (
@@ -17,7 +17,6 @@ const Navbar = () => {
           <div className="logo-container">
             <Link href="/" className="logo-link">
               <span className="logo-text">WebGen</span>
-              <span className="logo-badge">v1.0</span>
             </Link>
           </div>
 

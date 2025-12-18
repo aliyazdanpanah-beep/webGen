@@ -1,7 +1,6 @@
 /* Navbar Container */
 .navbar-container {
   background: white;
-  border-bottom: 1px solid #eaeaea;
   padding: 1rem 0;
 }
 
@@ -30,12 +29,7 @@
 .logo-text {
   font-size: 1.5rem;
   font-weight: bold;
-  color: #0070f3;
-}
-
-.logo-badge {
-  font-size: 0.8rem;
-  color: #666;
+  color: #000;
 }
 
 /* Navigation links - always visible */
@@ -49,10 +43,6 @@
   text-decoration: none;
   font-weight: 500;
   white-space: nowrap; /* Prevent text wrapping */
-}
-
-.nav-link:hover {
-  color: #0070f3;
 }
 
 /* Mobile responsiveness - just shrink */
