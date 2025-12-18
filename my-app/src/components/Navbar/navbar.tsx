@@ -22,11 +22,60 @@ const Navbar = () => {
   ];
 
   return (
-    <div className="NavWrapper">
-      {Nav.map((item) => (
-        <Link href={item.href}> {item.title} </Link>
-      ))}
-    </div>
+    <nav className="navbar-container">
+      <div className="navbar-wrapper">
+        <div className="navbar-inner">
+          {/* Logo */}
+          <div className="logo-container">
+            <Link href="/" className="logo-link">
+              <span className="logo-text">WebGen</span>
+              <span className="logo-badge">v1.0</span>
+            </Link>
+          </div>
+
+          {/* Desktop Navigation */}
+          <div className="desktop-nav">
+            {Nav.map((item) => (
+              <Link key={item.href} href={item.href} className="nav-link">
+                {item.title}
+              </Link>
+            ))}
+          </div>
+
+          {/* Mobile Menu Button */}
+          <button className="mobile-menu-button">
+            <svg
+              className="mobile-menu-icon"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+
+        {/* Mobile Navigation */}
+        <div className="mobile-nav">
+          <div className="mobile-nav-inner">
+            {Nav.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="mobile-nav-link"
+              >
+                {item.title}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </div>
+    </nav>
   );
 };
 
