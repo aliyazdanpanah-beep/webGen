@@ -1,7 +1,6 @@
 /* Base Styles */
 .navbar-container {
   background: white;
-  border-bottom: 1px solid #eaeaea;
   padding: 1rem 0;
 }
 
@@ -17,12 +16,19 @@
   justify-content: space-between;
 }
 
-/* Logo */
 .logo-link {
   display: flex;
   align-items: center;
   gap: 0.5rem;
   text-decoration: none;
+}
+
+.NavLeft {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  gap: 5px;
 }
 
 .logo-text {
@@ -36,23 +42,17 @@
   color: #666;
 }
 
-/* Navigation Links */
 .desktop-nav {
   display: flex;
   gap: 2rem;
 }
 
 .nav-link {
-  color: #333;
+  color: #808080;
   text-decoration: none;
   font-weight: 500;
 }
 
-.nav-link:hover {
-  color: #0070f3;
-}
-
-/* Mobile Menu Button - Hidden by default */
 .mobile-menu-button {
   display: none;
   background: none;
@@ -67,12 +67,12 @@
   color: #333;
 }
 
-/* Mobile Navigation - Hidden by default */
 .mobile-nav {
-  display: none;
+  /* display: none; */
+  position: absolute;
+  top: 0;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   .desktop-nav {
     display: none;

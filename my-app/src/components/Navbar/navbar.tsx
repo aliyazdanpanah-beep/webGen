@@ -21,6 +21,14 @@ const Navbar = () => {
     },
   ];
 
+//   const handelNav = () => {
+//     let NavB = document.getElementById("NavBtn")
+//     let NavM = document.getElementById("NavM")
+
+//     if (NavM?.style)
+
+//   }
+
   return (
     <nav className="navbar-container">
       <div className="navbar-wrapper">
@@ -28,8 +36,9 @@ const Navbar = () => {
           {/* Logo */}
           <div className="logo-container">
             <Link href="/" className="logo-link">
-              <span className="logo-text">WebGen</span>
-              <span className="logo-badge">v1.0</span>
+              <div className="NavLeft">
+                <span className="logo-text">WebGen</span>
+              </div>
             </Link>
           </div>
 
@@ -43,7 +52,7 @@ const Navbar = () => {
           </div>
 
           {/* Mobile Menu Button */}
-          <button className="mobile-menu-button">
+          {/* <button id="NavBtn" className="mobile-menu-button">
             <svg
               className="mobile-menu-icon"
               fill="none"
@@ -57,11 +66,11 @@ const Navbar = () => {
                 d="M4 6h16M4 12h16M4 18h16"
               />
             </svg>
-          </button>
+          </button> */}
         </div>
 
         {/* Mobile Navigation */}
-        <div className="mobile-nav">
+        {/* <div id="NavM" className="mobile-nav">
           <div className="mobile-nav-inner">
             {Nav.map((item) => (
               <Link
@@ -73,7 +82,7 @@ const Navbar = () => {
               </Link>
             ))}
           </div>
-        </div>
+        </div> */}
       </div>
     </nav>
   );
