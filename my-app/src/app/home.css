@@ -38,6 +38,7 @@
 .personalText {
   display: flex;
   align-items: center;
+  justify-content: center;    
 }
 
 .personalText h4 {
@@ -56,6 +57,11 @@
   letter-spacing: 0.7px;
 }
 
-.personalText span {
-  margin-right: 10px;
+.icon {
+  margin-right: 45px;
+}
+
+.icon svg {
+  width: 30px;
+  height: 30px;
 }
