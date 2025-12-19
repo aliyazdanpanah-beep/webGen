@@ -16,18 +16,28 @@ const Home = () => {
           <button>Get in Touch</button>
 
           <div className="personalText">
-            <h4>Empowering Individuals and Businesses</h4>
-            <p>
-              As an experienced professional, I leverage my diverse skills and
-              knowledge to deliver tailored solutions that address your unique
-            </p>
+            <div className="icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" className="bi bi-person-fill" viewBox="0 0 16 16">
+  <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
+</svg></div>
+            <div className="part">
+              <h4>Empowering Individuals and Businesses</h4>
+              <p>
+                As an experienced professional, I leverage my diverse skills and
+                knowledge to deliver tailored solutions that address your unique
+              </p>
+            </div>
           </div>
           <div className="personalText">
-            <h4>About Me</h4>
-            <p>
-              I am a passionate and driven individual dedicated to empowering
-              others
-            </p>
+            <div className="icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" className="bi bi-person-fill" viewBox="0 0 16 16">
+  <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
+</svg></div>
+            <div className="part">
+              <h4>About Me</h4>
+              <p>
+                I am a passionate and driven individual dedicated to empowering
+                others
+              </p>
+            </div>
           </div>
         </div>
       </section>

@@ -1,7 +1,7 @@
 .personal {
   display: flex;
   width: 100%;
-  align-items: center;
+  gap: 30px;
   justify-content: space-around;
 }
 
@@ -13,4 +13,49 @@
 
 .personalInfo {
   width: 45%;
+}
+
+.personalInfo h1 {
+  font-weight:lighter;
+  font-size: 50px;
+  letter-spacing: 1.3px;
+}
+
+.personalInfo p {
+  color: #808080;
+  margin: 30px 0;
+  font-size: 16px;
+}
+
+.personalInfo button {
+  padding: 10px 30px;
+  border: none;
+  color: #fff;
+  border-radius: 15px;
+  background-color: #1c1c1c;
+}
+
+.personalText {
+  display: flex;
+  align-items: center;
+}
+
+.personalText h4 {
+  font-size: large;
+  font-weight: normal;
+  margin: 0;
+  gap: 20px;
+}
+
+.personalText h4:nth-child(1) {
+  margin-top: 30px;
+}
+
+.personalText p {
+  margin-top: 10px;
+  letter-spacing: 0.7px;
+}
+
+.personalText span {
+  margin-right: 10px;
 }
