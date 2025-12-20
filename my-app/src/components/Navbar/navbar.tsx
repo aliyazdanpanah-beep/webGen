@@ -1,6 +1,7 @@
 import Link from "next/link";
 import "./navbar.css";
 import Container from "../container/container";
+import HandelMenu from "../handelMenu/handelMenu";
 
 const Navbar = () => {
   const Nav = [
@@ -9,6 +10,7 @@ const Navbar = () => {
     { title: "Service", href: "/service" },
     { title: "Get Touch", href: "/tuch" },
   ];
+
 
   return (
     <Container>
@@ -29,6 +31,7 @@ const Navbar = () => {
                   <div className="NavText"> {item.title} </div>
                 </Link>
               ))}
+              <HandelMenu />
             </div>
           </div>
         </div>
