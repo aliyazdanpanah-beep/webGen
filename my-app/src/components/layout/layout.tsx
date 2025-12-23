@@ -1,7 +1,9 @@
-"use client"
-
-const Layout = ({children}: {children: React.ReactNode}) => {
-  return 
+interface IChildrenProp {
+  children: React.ReactNode;
 }
 
-export default Layout
+const Layout = ({ children }: IChildrenProp) => {
+  <div> {children} </div>;
+};
+
+export default Layout;
