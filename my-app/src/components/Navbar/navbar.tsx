@@ -1,9 +1,13 @@
+"use client"
 import Link from "next/link";
 import "./navbar.css";
 import Container from "../container/container";
-import HandelMenu from "../handelMenu/handelMenu";
+import { useContext } from "react";
+import { ThemContext, useThem } from "@/context/toggle/toggle";
 
 const Navbar = () => {
+  const {ToggleThem, isDark} = useThem()
+
   const Nav = [
     { title: "Home", href: "/" },
     { title: "About", href: "/about" },
@@ -31,7 +35,6 @@ const Navbar = () => {
                   <div className="NavText"> {item.title} </div>
                 </Link>
               ))}
-              <HandelMenu />
             </div>
           </div>
         </div>
