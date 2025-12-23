@@ -1,0 +1,13 @@
+{
+  "register": {
+    "statuse": true,
+    "data": [
+      {
+        "user": "ali",
+        "pass": "3490676688",
+        "gender": "male",
+        "age": "19"
+      }
+    ]
+  }
+}

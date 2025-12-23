@@ -1,6 +1,7 @@
 import './page.css'
 
-const Service = () => {
+async function Service () {
+  
   return (
     <div className="sginInWrapper">
       <div className="sginIn">
