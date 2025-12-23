@@ -1,4 +1,7 @@
-"use client"
+"use client";
+
+import { ThemContext, ThemProvider } from "@/context/toggle/toggle";
+import Navbar from "../Navbar/navbar";
 
 interface IChildrenProp {
   children: React.ReactNode;
@@ -6,10 +9,11 @@ interface IChildrenProp {
 
 const Layout = ({ children }: IChildrenProp) => {
   return (
-     <div>
-       {children}
-     </div>
-  )
+    <ThemProvider>
+      <Navbar />
+      {children}
+    </ThemProvider>
+  );
 };
 
 export default Layout;
