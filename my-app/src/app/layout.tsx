@@ -18,12 +18,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <Providers>
-          <Layout>
-            <Navbar /> {/* ✅ درست اینجاست */}
+        <Layout>
+          <Providers>
+            <Navbar />
             {children}
-          </Layout>
-        </Providers>
+          </Providers>
+        </Layout>
       </body>
     </html>
   );
