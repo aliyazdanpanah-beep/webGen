@@ -18,11 +18,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <Layout>
-          {/* <Providers> */}
-            {children}
-          {/* </Providers> */}
-        </Layout>
+        <Layout>{children}</Layout>
       </body>
     </html>
   );

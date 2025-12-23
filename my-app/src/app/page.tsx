@@ -15,11 +15,20 @@ const Home = () => {
             : { background: "#fff", color: "#000" }
         }
       >
-        <div className="personalImage"></div>
+        <div
+          className="personalImage"
+          style={
+            isDark
+              ? { background: "#fafafa", color: "#000" }
+              : { background: "#131313", color: "#fff" }
+          }
+        ></div>
 
         <div className="personalInfo">
-          <h1>Introducing My Personal Brand</h1>
-          <p>
+          <h1 style={isDark ? { color: "#fff" } : { color: "#000" }}>
+            Introducing My Personal Brand
+          </h1>
+          <p style={isDark ? { color: "#fff" } : { color: "#808080" }}>
             Welcome to my personal website, where I showcase my expertise,
             services
           </p>
