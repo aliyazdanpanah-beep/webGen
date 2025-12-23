@@ -3,7 +3,11 @@ interface IChildrenProp {
 }
 
 const Layout = ({ children }: IChildrenProp) => {
-  <div> {children} </div>;
+  return (
+     <div>
+       {children}
+     </div>
+  )
 };
 
 export default Layout;
