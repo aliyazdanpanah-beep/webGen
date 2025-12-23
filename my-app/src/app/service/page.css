@@ -1,0 +1,18 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.sginInWrapper {
+  display: flex;
+  height: 90dvh;
+  align-items: center;
+  justify-content: center;
+}
+
+input {
+  margin: 20px;
+  outline: none;
+}
