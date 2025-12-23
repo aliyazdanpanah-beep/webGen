@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar/navbar";
 import { Providers } from "@/context/providers/ThemProvider";
+import Layout from "@/components/layout/layout";
 
 export const metadata: Metadata = {
   title: "WebGen",
@@ -18,8 +19,10 @@ export default function RootLayout({
     <html lang="en">
       <body>
         <Providers>
-          <Navbar /> {/* ✅ درست اینجاست */}
-          {children}
+          <Layout>
+            <Navbar /> {/* ✅ درست اینجاست */}
+            {children}
+          </Layout>
         </Providers>
       </body>
     </html>
