@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import Link from "next/link";
 import "./navbar.css";
 import Container from "../container/container";
@@ -6,19 +6,24 @@ import { useContext } from "react";
 import { ThemContext, useThem } from "@/context/toggle/toggle";
 
 const Navbar = () => {
-  const {ToggleThem, isDark} = useThem()
+  const { ToggleThem, isDark } = useThem();
 
   const Nav = [
     { title: "Home", href: "/" },
     { title: "About", href: "/about" },
     { title: "Service", href: "/service" },
-    { title: "Get Touch", href: "/tuch" },
   ];
-
 
   return (
     <Container>
-      <nav className="navbar-container">
+      <nav
+        className="navbar-container"
+        style={
+          isDark
+            ? { background: "#131313", color: "#fff" }
+            : { background: "#fff", color: "#000" }
+        }
+      >
         <div className="navbar-wrapper">
           <div className="navbar-inner">
             {/* Logo */}
@@ -35,6 +40,7 @@ const Navbar = () => {
                   <div className="NavText"> {item.title} </div>
                 </Link>
               ))}
+              <button onClick={ToggleThem}>Dark</button>
             </div>
           </div>
         </div>
