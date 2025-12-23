@@ -1,10 +1,20 @@
+"use client";
 import Container from "@/components/container/container";
 import "./home.css";
+import { useThem } from "@/context/toggle/toggle";
 
 const Home = () => {
+  const { isDark } = useThem();
   return (
     <Container>
-      <section className="personal">
+      <section
+        className="personal"
+        style={
+          isDark
+            ? { background: "#131313", color: "#fff" }
+            : { background: "#fff", color: "#000" }
+        }
+      >
         <div className="personalImage"></div>
 
         <div className="personalInfo">
