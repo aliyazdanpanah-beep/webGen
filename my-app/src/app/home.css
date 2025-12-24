@@ -1,23 +1,44 @@
+/* استایل پایه */
 .personal {
-  display: flex;
   width: 100%;
-  gap: 30px;
-  align-items: center;
-  justify-content: space-around;
-  padding: 50px 0;
+  padding: 50px 20px;
+  box-sizing: border-box;
 }
 
+.personal-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+@media (min-width: 768px) {
+  .personal-container {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/* تصویر */
 .personalImage {
-  width: 45%;
-  height: 500px;
+  width: 100%;
+  height: 300px;
   background: linear-gradient(135deg, #0a0a0a 0%, #2a2a2a 100%);
   border-radius: 20px;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
   position: relative;
   overflow: hidden;
 }
 
-/* افکت مینیمال روی تصویر */
+@media (min-width: 768px) {
+  .personalImage {
+    width: 48%;
+    height: 500px;
+  }
+}
+
 .personalImage::before {
   content: '';
   position: absolute;
@@ -28,30 +49,47 @@
   background: linear-gradient(45deg, transparent 50%, rgba(255,255,255,0.01) 100%);
 }
 
+/* محتوا */
 .personalInfo {
-  width: 45%;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .personalInfo {
+    width: 48%;
+  }
 }
 
 .personalInfo h1 {
   font-weight: 700;
-  font-size: 52px;
-  letter-spacing: -0.5px;
+  font-size: 36px;
   line-height: 1.1;
-  margin-bottom: 25px;
-  color: #000000;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  margin-bottom: 20px;
+}
+
+@media (min-width: 768px) {
+  .personalInfo h1 {
+    font-size: 52px;
+  }
 }
 
 .personalInfo > p {
-  color: #5a5a5a;
-  margin: 25px 0;
-  font-size: 18px;
+  margin: 20px 0;
+  font-size: 16px;
   line-height: 1.6;
   font-weight: 400;
 }
 
-.personalInfo button {
-  padding: 16px 36px;
+@media (min-width: 768px) {
+  .personalInfo > p {
+    font-size: 18px;
+    margin: 25px 0;
+  }
+}
+
+/* دکمه */
+.personal-btn {
+  padding: 14px 32px;
   border: none;
   color: #fff;
   border-radius: 12px;
@@ -60,298 +98,110 @@
   font-weight: 500;
   cursor: pointer;
   transition: all 0.3s ease;
-  margin-bottom: 40px;
-  letter-spacing: 0.5px;
-  position: relative;
-  overflow: hidden;
+  margin: 25px 0;
+  display: block;
 }
 
-.personalInfo button::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: -100%;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
-  transition: left 0.6s ease;
+@media (min-width: 768px) {
+  .personal-btn {
+    padding: 16px 36px;
+    margin: 40px 0;
+  }
 }
 
-.personalInfo button:hover::before {
-  left: 100%;
-}
-
-.personalInfo button:hover {
+.personal-btn:hover {
   transform: translateY(-2px);
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
 }
 
-/* استایل کارت‌ها برای دسکتاپ */
+/* آیتم‌ها */
+.personal-items {
+  margin-top: 20px;
+}
+
 .personalText {
   display: flex;
-  align-items: center;
+  flex-direction: column;
   background: #ffffff;
-  padding: 28px;
+  padding: 24px;
   border-radius: 16px;
   margin-bottom: 20px;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   border: 1px solid #f0f0f0;
-  position: relative;
+  text-align: center;
 }
 
-.personalText:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
-  border-color: #e0e0e0;
-}
-
-.personalText h4 {
-  font-size: 20px;
-  font-weight: 600;
-  margin: 0 0 12px 0;
-  color: #111111;
-  letter-spacing: -0.3px;
-}
-
-.personalText p {
-  margin-top: 8px;
-  letter-spacing: 0.2px;
-  line-height: 1.7;
-  color: #666666;
-  margin-bottom: 0;
-  font-weight: 400;
+@media (min-width: 768px) {
+  .personalText {
+    flex-direction: row;
+    text-align: left;
+    padding: 28px;
+  }
 }
 
 .icon {
-  margin-right: 25px;
+  margin: 0 auto 20px;
   display: flex;
   align-items: center;
   justify-content: center;
-  min-width: 64px;
-  height: 64px;
+  width: 60px;
+  height: 60px;
   background: #f8f8f8;
   border-radius: 16px;
   padding: 10px;
   border: 1px solid #f0f0f0;
-  transition: all 0.3s ease;
 }
 
-.personalText:hover .icon {
-  background: #000000;
-  transform: scale(1.05);
+@media (min-width: 768px) {
+  .icon {
+    margin: 0 25px 0 0;
+    min-width: 64px;
+    height: 64px;
+  }
 }
 
 .icon svg {
-  width: 28px;
-  height: 28px;
+  width: 24px;
+  height: 24px;
   fill: #333333;
-  transition: all 0.3s ease;
 }
 
-.personalText:hover .icon svg {
-  fill: #ffffff;
+@media (min-width: 768px) {
+  .icon svg {
+    width: 28px;
+    height: 28px;
+  }
 }
 
 .part {
   flex: 1;
 }
 
-/* ===================== */
-/* Responsive Only */
-/* ===================== */
-
-/* تبلت */
-@media (max-width: 1024px) {
-  .personal {
-    gap: 25px;
-  }
-
-  .personalInfo h1 {
-    font-size: 44px;
-  }
-
-  .personalImage {
-    height: 420px;
-  }
+.part h4 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 12px 0;
 }
 
-/* موبایل */
-@media (max-width: 768px) {
-  .personal {
-    flex-direction: column;
-    gap: 40px;
-    padding: 20px 0;
-  }
-
-  .personalImage,
-  .personalInfo {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  .personalImage {
-    height: 300px;
-    border-radius: 16px;
-  }
-
-  /* تیتر اصلی */
-  .personalInfo h1 {
-    font-size: 36px;
-    line-height: 1.15;
-    text-align: left;
-    margin-bottom: 20px;
-  }
-
-  /* متن توضیح */
-  .personalInfo > p {
-    font-size: 17px;
-    margin: 20px 0 30px;
-    text-align: left;
-    line-height: 1.7;
-  }
-
-  .personalInfo button {
-    width: 100%;
-    max-width: none;
-    font-size: 16px;
-    padding: 18px;
-    display: block;
-    margin: 0 auto 35px;
-    font-weight: 500;
-  }
-
-  /* استایل کارت‌ها در موبایل */
-  .personalText {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    padding: 32px 24px;
-    background: #ffffff;
-    border-radius: 20px;
-    margin-bottom: 24px;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
-    border: 1px solid #f5f5f5;
-    position: relative;
-    overflow: hidden;
-  }
-
-  /* افکت بک‌گراند پشت کارت‌ها */
-  .personalText:nth-child(4) {
-    background: #ffffff;
-  }
-
-  .personalText:nth-child(5) {
-    background: #ffffff;
-  }
-
-  /* خط جداکننده بین کارت‌ها */
-  .personalText:not(:last-child)::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 24px;
-    right: 24px;
-    height: 1px;
-    background: linear-gradient(to right, transparent, #f0f0f0, transparent);
-  }
-
-  /* آیکون در موبایل */
-  .icon {
-    margin: 0 0 24px 0;
-    width: 72px;
-    height: 72px;
-    background: #f8f8f8;
-    border-radius: 20px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 18px;
-    border: 1px solid #f0f0f0;
-  }
-
-  .icon svg {
-    width: 28px;
-    height: 28px;
-    fill: #333333;
-  }
-
-  /* متن در کارت موبایل */
-  .personalText h4 {
-    font-size: 22px;
-    font-weight: 600;
-    margin-bottom: 16px;
-    color: #000000;
-  }
-
-  .personalText p {
-    font-size: 16px;
-    line-height: 1.7;
-    color: #666666;
-    text-align: center;
-    padding: 0;
-  }
-
-  /* فاصله بین کارت‌ها */
-  .personalText + .personalText {
-    margin-top: 8px;
-  }
-}
-
-/* موبایل کوچک */
-@media (max-width: 480px) {
-  .personalImage {
-    height: 260px;
-  }
-
-  .personalInfo h1 {
-    font-size: 32px;
-  }
-
-  .personalInfo > p {
-    font-size: 16px;
-  }
-
-  .personalInfo button {
-    font-size: 15px;
-    padding: 16px;
-  }
-
-  .personalText {
-    padding: 28px 20px;
-    margin-bottom: 20px;
-    border-radius: 18px;
-  }
-
-  .icon {
-    width: 64px;
-    height: 64px;
-    padding: 16px;
-    border-radius: 18px;
-  }
-
-  .icon svg {
-    width: 24px;
-    height: 24px;
-  }
-
-  .personalText h4 {
+@media (min-width: 768px) {
+  .part h4 {
     font-size: 20px;
   }
+}
 
-  .personalText p {
-    font-size: 15px;
+.part p {
+  line-height: 1.6;
+  color: #666666;
+  margin: 0;
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  .part p {
+    font-size: inherit;
   }
 }
 
-/* دسکتاپ بزرگ */
-@media (min-width: 1200px) {
-  .personal {
-    max-width: 1200px;
-    margin: 0 auto;
-  }
-}
-
-/* انیمیشن‌های ظریف */
+/* انیمیشن */
 @keyframes fadeInUp {
   from {
     opacity: 0;
@@ -367,28 +217,12 @@
   animation: fadeInUp 0.5s ease forwards;
 }
 
-.personalText:nth-child(4) {
+.personalText:nth-child(2) {
   animation-delay: 0.1s;
 }
 
-.personalText:nth-child(5) {
+.personalText:nth-child(3) {
   animation-delay: 0.2s;
-}
-
-/* افکت‌های مینیمال اضافی */
-.personalImage {
-  animation: subtleFloat 6s ease-in-out infinite;
-}
-
-@keyframes subtleFloat {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-10px); }
-}
-
-/* برجستگی مینیمال روی hover */
-.personalInfo button:active {
-  transform: translateY(0);
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 
 
@@ -528,4 +362,12 @@
     width: 48%;
     height: 500px;
   }
+}
+
+.item-box h3 {
+  color: #808080;
+}
+
+.item-box p {
+  color: #706D6D;
 }
