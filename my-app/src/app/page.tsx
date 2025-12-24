@@ -92,7 +92,8 @@ const Home = () => {
             <div className="part">
               <h4>Digital Marketing</h4>
               <p>
-                Elevate your online presence and reach with our data-driven digital marketing strategies
+                Elevate your online presence and reach with our data-driven
+                digital marketing strategies
               </p>
             </div>
           </div>
@@ -101,9 +102,21 @@ const Home = () => {
 
       <section className="exprince">
         <div className="EXWrapper">
-          <div className="exprinceImage"></div>
+          <div className="exprinceText">
+            <h1>our Exprince</h1>
 
-          <div className="exprinceText"></div>
+            <p>
+              At the core of our services lies a deep understanding of the
+              ever-evolving digital landscape. We stay ahead of the curve,
+              continuously refining our skills and adopting the latest
+              techniques to ensure our clients consistently achieve their
+              objectives
+            </p>
+
+            <button>Explore Now</button>
+          </div>
+
+          <div className="exprinceImage"></div>
         </div>
       </section>
     </Container>
