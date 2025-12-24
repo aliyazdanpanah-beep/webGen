@@ -4,20 +4,24 @@ interface ILoginItem {
   id?: string;
   user?: string;
   pass?: number;
-  gender?: string;
+  genders?: string;
   age?: number;
 }
 
-// interface ILoginResponse {
-//   login: {
-//     statuse: boolean;
-//     data: ILoginItem[];
-//   };
-// }
+interface IApiRespanse {
+  login: ILoginItem[]
+}
 
 async function Service() {
   const result = await fetch("http://localhost:4000/login");
-  const responseData = (await result.json()) as ILoginItem;
+
+  console.log("status :", result.status)
+  console.log("OK! :", result.ok)
+
+  const responseData = (await result.json()) as IApiRespanse;
+
+  // const firstItem = responseData.login[0]
+  // console.log(firstItem.user)
 
   return (
     <div className="sginInWrapper">
