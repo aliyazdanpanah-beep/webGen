@@ -100,12 +100,19 @@ const Home = () => {
         </div>
       </section>
 
-      <section className="exprince">
+      <section
+        className="exprince"
+        style={
+          isDark
+            ? { background: "#131313", color: "#fff" }
+            : { background: "#fff", color: "#000" }
+        }
+      >
         <div className="EXWrapper">
           <div className="exprinceText">
             <h1>our Exprince</h1>
 
-            <p>
+            <p style={isDark ? { color: "#fff" } : { color: "#000" }}>
               At the core of our services lies a deep understanding of the
               ever-evolving digital landscape. We stay ahead of the curve,
               continuously refining our skills and adopting the latest
@@ -113,33 +120,36 @@ const Home = () => {
               objectives
             </p>
 
-            <button>Explore Now</button>
+            <button className="BTN">Explore Now</button>
 
             <div className="exprinceItem">
               <div className="exprinceItamValue">
-                <div style={{textAlign: "left", width: "151px"}}>
+                <div className="item-box">
                   <h3>Web Design</h3>
                   <p>Branding</p>
                 </div>
-                 <div style={{textAlign: "left", width: "151px"}}>
-                  <h3>Web Design</h3>
-                  <p>Branding</p>
+                <div className="item-box">
+                  <h3>Strategy</h3>
+                  <p>Implementation</p>
                 </div>
               </div>
               <div className="exprinceItamValue">
-                <div style={{textAlign: "left", width: "151px"}}>
-                  <h3>Digitsl Marketing</h3>
+                <div className="item-box">
+                  <h3>Digital Marketing</h3>
                   <p>Consulting</p>
                 </div>
-                <div style={{textAlign: "left", width: "151px"}}>
-                  <h3>Digitsl Marketing</h3>
-                  <p>Consulting</p>
+                <div className="item-box">
+                  <h3>Support</h3>
+                  <p>can call 24 H</p>
                 </div>
               </div>
             </div>
           </div>
 
-          <div className="exprinceImage"></div>
+          <div
+            className="exprinceImage"
+            style={isDark ? { background: "#fff" } : { background: "#131313" }}
+          ></div>
         </div>
       </section>
     </Container>
