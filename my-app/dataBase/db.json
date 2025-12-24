@@ -1,13 +1,11 @@
 {
-  "login": {
-    "statuse": true,
-    "data": [
-      {
-        "user": "ali",
-        "pass": "3490676688",
-        "gender": "male",
-        "age": "19"
-      }
-    ]
-  }
+  "login": [
+    {
+      "id": "1",
+      "user": "Ali",
+      "pass": 3490676688,
+      "genders": "male",
+      "age": 10
+    }
+  ]
 }
