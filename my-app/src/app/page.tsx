@@ -114,6 +114,29 @@ const Home = () => {
             </p>
 
             <button>Explore Now</button>
+
+            <div className="exprinceItem">
+              <div className="exprinceItamValue">
+                <div style={{textAlign: "left", width: "151px"}}>
+                  <h3>Web Design</h3>
+                  <p>Branding</p>
+                </div>
+                 <div style={{textAlign: "left", width: "151px"}}>
+                  <h3>Web Design</h3>
+                  <p>Branding</p>
+                </div>
+              </div>
+              <div className="exprinceItamValue">
+                <div style={{textAlign: "left", width: "151px"}}>
+                  <h3>Digitsl Marketing</h3>
+                  <p>Consulting</p>
+                </div>
+                <div style={{textAlign: "left", width: "151px"}}>
+                  <h3>Digitsl Marketing</h3>
+                  <p>Consulting</p>
+                </div>
+              </div>
+            </div>
           </div>
 
           <div className="exprinceImage"></div>
