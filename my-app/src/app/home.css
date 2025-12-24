@@ -456,6 +456,12 @@
   left: 100%;
 }
 
+.EXWrapper .exprinceText button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+
+}
+
 .EXWrapper .exprinceImage {
   width: 45%;
   height: 500px;
