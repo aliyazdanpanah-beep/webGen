@@ -36,7 +36,8 @@ const Home = () => {
             <button className="personal-btn">Get in Touch</button>
 
             <div className="personal-items">
-              <div className="personalText">
+              <div className="personalText" 
+                style={isDark? {background: "#131313", border: "none"} : {background: "#fff"}} >
                 <div className="icon">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -58,7 +59,9 @@ const Home = () => {
                   </p>
                 </div>
               </div>
-              <div className="personalText">
+              <div className="personalText"
+                style={isDark? {background: "#131313", border: "none"} : {background: "#fff"}}
+              >
                 <div className="icon">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -79,7 +82,9 @@ const Home = () => {
                   </p>
                 </div>
               </div>
-              <div className="personalText">
+              <div className="personalText"
+                style={isDark? {background: "#131313", border: "none"} : {background: "#fff"}}
+              >
                 <div className="icon">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -155,6 +160,87 @@ const Home = () => {
             className="exprinceImage"
             style={isDark ? { background: "#fff" } : { background: "#131313" }}
           ></div>
+        </div>
+      </section>
+
+      {/* why chose Us ? */}
+
+      <section className="personal">
+        <h1 className="chooseText">Why Choose Us</h1>
+        <p className="choosePar">
+          Our commitment to excellence, personalized approach, and track record
+          of delivering successful outcomes set us apart
+        </p>
+        <div className="personal-container">
+          <div className="personalInfo">
+            <div className="personal-items">
+              <div className="personalText">
+                <div className="icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    className="bi bi-person-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                  </svg>
+                </div>
+                <div className="part">
+                  <h4>Design</h4>
+                  <p>
+                    Our team of talented designers crafts visually stunning and
+                    user-friendly digital experiences
+                  </p>
+                </div>
+              </div>
+
+              <div className="personalText">
+                <div className="icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    className="bi bi-person-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                  </svg>
+                </div>
+                <div className="part">
+                  <h4>Development</h4>
+                  <p>
+                    We build robust, scalable, and high-performance solutions
+                    using the latest technologies
+                  </p>
+                </div>
+              </div>
+
+              <div className="personalText">
+                <div className="icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    className="bi bi-person-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                  </svg>
+                </div>
+                <div className="part">
+                  <h4>Support</h4>
+                  <p>
+                    Our dedicated support team ensures your project runs
+                    smoothly with continuous maintenance
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
     </Container>

@@ -371,3 +371,19 @@
 .item-box p {
   color: #706D6D;
 }
+
+
+/* Why Choose Us */
+
+
+.chooseText {
+  text-align: center;
+  font-weight: normal;
+  font-size: 36px;
+  margin: 30px 0;
+}
+
+.choosePar {
+  text-align: center;
+  color: #808080;
+}
