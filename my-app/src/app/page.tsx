@@ -36,8 +36,14 @@ const Home = () => {
             <button className="personal-btn">Get in Touch</button>
 
             <div className="personal-items">
-              <div className="personalText" 
-                style={isDark? {background: "#131313", border: "none"} : {background: "#fff"}} >
+              <div
+                className="personalText"
+                style={
+                  isDark
+                    ? { background: "#131313", border: "none" }
+                    : { background: "#fff" }
+                }
+              >
                 <div className="icon">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -59,8 +65,13 @@ const Home = () => {
                   </p>
                 </div>
               </div>
-              <div className="personalText"
-                style={isDark? {background: "#131313", border: "none"} : {background: "#fff"}}
+              <div
+                className="personalText"
+                style={
+                  isDark
+                    ? { background: "#131313", border: "none" }
+                    : { background: "#fff" }
+                }
               >
                 <div className="icon">
                   <svg
@@ -82,8 +93,13 @@ const Home = () => {
                   </p>
                 </div>
               </div>
-              <div className="personalText"
-                style={isDark? {background: "#131313", border: "none"} : {background: "#fff"}}
+              <div
+                className="personalText"
+                style={
+                  isDark
+                    ? { background: "#131313", border: "none" }
+                    : { background: "#fff" }
+                }
               >
                 <div className="icon">
                   <svg
@@ -165,16 +181,32 @@ const Home = () => {
 
       {/* why chose Us ? */}
 
-      <section className="personal">
+      <section className="personal"
+        style={
+          isDark
+            ? { background: "#131313", color: "#fff" }
+            : { background: "#fff", color: "#000" }
+        }
+      >
         <h1 className="chooseText">Why Choose Us</h1>
-        <p className="choosePar">
+        <p className="choosePar"
+          style={isDark? {color: "#fff"} : {color: "#808080"}}
+        >
           Our commitment to excellence, personalized approach, and track record
           of delivering successful outcomes set us apart
         </p>
-        <div className="personal-container">
+        <div className="personal-container"
+          style={{margin: '30px 0'}} 
+        >
           <div className="personalInfo">
             <div className="personal-items">
-              <div className="personalText">
+              <div className="personalText"
+                   style={
+                  isDark
+                    ? { background: "#131313", border: "none" }
+                    : { background: "#fff" }
+                }
+              >
                 <div className="icon">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -196,7 +228,13 @@ const Home = () => {
                 </div>
               </div>
 
-              <div className="personalText">
+              <div className="personalText"
+                 style={
+                  isDark
+                    ? { background: "#131313", border: "none" }
+                    : { background: "#fff" }
+                }
+              >
                 <div className="icon">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -210,15 +248,21 @@ const Home = () => {
                   </svg>
                 </div>
                 <div className="part">
-                  <h4>Development</h4>
+                  <h4>Branding</h4>
                   <p>
-                    We build robust, scalable, and high-performance solutions
-                    using the latest technologies
+                    Elevate your brand identity with our strategic branding
+                    services. We'll help you define your unique
                   </p>
                 </div>
               </div>
 
-              <div className="personalText">
+              <div className="personalText"
+                 style={
+                  isDark
+                    ? { background: "#131313", border: "none" }
+                    : { background: "#fff" }
+                }
+              >
                 <div className="icon">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -232,10 +276,10 @@ const Home = () => {
                   </svg>
                 </div>
                 <div className="part">
-                  <h4>Support</h4>
+                  <h4>Digital Marketing</h4>
                   <p>
-                    Our dedicated support team ensures your project runs
-                    smoothly with continuous maintenance
+                    Our data-driven digital marketing strategies ensure your
+                    online presence reaches and resonates
                   </p>
                 </div>
               </div>
