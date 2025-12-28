@@ -14,6 +14,7 @@
 /* Flex layout for all items in one line */
 .navbar-inner {
   display: flex;
+  text-align: center;
   align-items: center;
   justify-content: space-between;
 }
@@ -95,4 +96,9 @@
     font-size: 0.85rem;
     padding: 0.25rem;
   }
+}
+
+.toggle {
+  width: 25px;
+  height: 25px;
 }

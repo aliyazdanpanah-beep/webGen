@@ -309,7 +309,7 @@ const Home = () => {
             id="contact-subtitle"
             style={isDark ? { color: "#fff" } : { color: "#808080" }}
           >
-            in 24 hours we are here call us
+            choose a way for conecting us our team availble at 24-hour we are here call us
           </p>
 
           <div id="contact-ways">
