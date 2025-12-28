@@ -431,3 +431,253 @@ a {
 
 /* AI style for conect us secions */
 
+/* استایل اصلی بخش ارتباط با ما */
+.conectUs {
+  width: 100%;
+  padding: 50px 20px;
+  box-sizing: border-box;
+}
+
+#contact-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+#contact-title {
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 1.1;
+  margin-bottom: 15px;
+  color: inherit;
+}
+
+@media (min-width: 768px) {
+  #contact-title {
+    font-size: 36px;
+  }
+}
+
+#contact-subtitle {
+  margin: 0 0 30px 0;
+  font-size: 14px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #808080;
+}
+
+@media (min-width: 768px) {
+  #contact-subtitle {
+    font-size: 16px;
+    margin-bottom: 40px;
+  }
+}
+
+/* کانتینر روش‌های ارتباطی - همیشه افقی */
+#contact-ways {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+@media (min-width: 768px) {
+  #contact-ways {
+    gap: 25px;
+  }
+}
+
+/* آیتم‌های ارتباطی */
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  border-radius: 16px;
+  text-align: center;
+  min-height: 120px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: calc(50% - 8px);
+  min-width: 140px;
+}
+
+@media (min-width: 768px) {
+  .contact-item {
+    width: 200px;
+    min-height: 150px;
+    padding: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .contact-item {
+    width: 220px;
+  }
+}
+
+.contact-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* استایل برای حالت روشن (لایت) */
+.conectUs[style*="background: #fff"] .contact-item {
+  background: #808080;
+  color: #fff;
+  border: 1px solid #707070;
+}
+
+/* استایل برای حالت تاریک */
+.conectUs[style*="background: #131313"] .contact-item {
+  background: #fafafa;
+  color: #000;
+  border: 1px solid #e0e0e0;
+}
+
+/* آیکون */
+.contact-icon {
+  margin: 0 auto 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 16px;
+  padding: 8px;
+}
+
+@media (min-width: 768px) {
+  .contact-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 20px;
+  }
+}
+
+.contact-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+@media (min-width: 768px) {
+  .contact-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* استایل آیکون برای حالت روشن */
+.conectUs[style*="background: #fff"] .contact-icon {
+  background: #707070;
+  border: 1px solid #606060;
+}
+
+.conectUs[style*="background: #fff"] .contact-icon svg {
+  fill: #fff;
+}
+
+/* استایل آیکون برای حالت تاریک */
+.conectUs[style*="background: #131313"] .contact-icon {
+  background: #e8e8e8;
+  border: 1px solid #d8d8d8;
+}
+
+.conectUs[style*="background: #131313"] .contact-icon svg {
+  fill: #333333;
+}
+
+/* افکت هاور برای حالت روشن */
+.conectUs[style*="background: #fff"] .contact-item:hover .contact-icon {
+  background: #000000;
+  border-color: #000000;
+}
+
+.conectUs[style*="background: #fff"] .contact-item:hover {
+  background: #000000;
+  border-color: #000000;
+}
+
+/* افکت هاور برای حالت تاریک */
+.conectUs[style*="background: #131313"] .contact-item:hover .contact-icon {
+  background: #000000;
+  border-color: #000000;
+}
+
+.conectUs[style*="background: #131313"] .contact-item:hover .contact-icon svg {
+  fill: #ffffff;
+}
+
+.conectUs[style*="background: #131313"] .contact-item:hover {
+  background: #000000;
+  color: #fff;
+  border-color: #000000;
+}
+
+/* محتوای آیتم */
+.contact-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-content h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  color: inherit;
+}
+
+@media (min-width: 768px) {
+  .contact-content h4 {
+    font-size: 18px;
+  }
+}
+
+/* لینک‌ها */
+#sms-link, #whatsapp-link {
+  text-decoration: none;
+  color: inherit;
+  width: calc(50% - 8px);
+  min-width: 140px;
+}
+
+@media (min-width: 768px) {
+  #sms-link, #whatsapp-link {
+    width: auto;
+  }
+}
+
+/* انیمیشن */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.contact-item {
+  animation: fadeInUp 0.5s ease forwards;
+  opacity: 0;
+}
+
+#sms-item {
+  animation-delay: 0.1s;
+}
+
+#whatsapp-item {
+  animation-delay: 0.2s;
+}

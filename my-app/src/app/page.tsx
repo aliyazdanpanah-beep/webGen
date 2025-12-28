@@ -330,6 +330,7 @@ const Home = () => {
               >
                 <div className="contact-icon" id="sms-icon">
                   <svg
+                    style={isDark ? { color: "#000" } : { color: "#fff" }}
                     xmlns="http://www.w3.org/2000/svg"
                     width="16"
                     height="16"
@@ -341,7 +342,9 @@ const Home = () => {
                   </svg>
                 </div>
                 <div className="contact-content" id="sms-content">
-                  <h4>SMS</h4>
+                  <h4 style={isDark ? { color: "#000" } : { color: "#fff" }}>
+                    SMS
+                  </h4>
                 </div>
               </div>
             </Link>
@@ -363,6 +366,7 @@ const Home = () => {
               >
                 <div className="contact-icon" id="whatsapp-icon">
                   <svg
+                    style={isDark ? { color: "#000" } : { color: "#fff" }}
                     xmlns="http://www.w3.org/2000/svg"
                     width="16"
                     height="16"
@@ -374,7 +378,9 @@ const Home = () => {
                   </svg>
                 </div>
                 <div className="contact-content" id="whatsapp-content">
-                  <h4>WhatsApp</h4>
+                  <h4 style={isDark ? { color: "#000" } : { color: "#fff" }}>
+                    WhatsApp
+                  </h4>
                 </div>
               </div>
             </Link>
