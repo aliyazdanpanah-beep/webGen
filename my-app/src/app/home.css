@@ -387,3 +387,53 @@
   text-align: center;
   color: #808080;
 }
+
+/* hoe to conect us */
+
+#Us {
+  text-align: center;
+}
+
+#us h3 {
+  margin: 10px 0;
+}
+
+.whatsapp-btn {
+            background-color: #25D366;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 50px;
+            font-size: 16px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px;
+        }
+        
+        .whatsapp-btn:hover {
+            background-color: #128C7E;
+        }
+        
+        .email-btn {
+            background-color: #EA4335;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 50px;
+            font-size: 16px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px;
+        }
+        
+        .email-btn:hover {
+            background-color: #D14836;
+        }

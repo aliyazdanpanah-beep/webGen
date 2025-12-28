@@ -181,7 +181,8 @@ const Home = () => {
 
       {/* why chose Us ? */}
 
-      <section className="personal"
+      <section
+        className="personal"
         style={
           isDark
             ? { background: "#131313", color: "#fff" }
@@ -189,19 +190,19 @@ const Home = () => {
         }
       >
         <h1 className="chooseText">Why Choose Us</h1>
-        <p className="choosePar"
-          style={isDark? {color: "#fff"} : {color: "#808080"}}
+        <p
+          className="choosePar"
+          style={isDark ? { color: "#fff" } : { color: "#808080" }}
         >
           Our commitment to excellence, personalized approach, and track record
           of delivering successful outcomes set us apart
         </p>
-        <div className="personal-container"
-          style={{margin: '30px 0'}} 
-        >
+        <div className="personal-container" style={{ margin: "30px 0" }}>
           <div className="personalInfo">
             <div className="personal-items">
-              <div className="personalText"
-                   style={
+              <div
+                className="personalText"
+                style={
                   isDark
                     ? { background: "#131313", border: "none" }
                     : { background: "#fff" }
@@ -228,8 +229,9 @@ const Home = () => {
                 </div>
               </div>
 
-              <div className="personalText"
-                 style={
+              <div
+                className="personalText"
+                style={
                   isDark
                     ? { background: "#131313", border: "none" }
                     : { background: "#fff" }
@@ -256,8 +258,9 @@ const Home = () => {
                 </div>
               </div>
 
-              <div className="personalText"
-                 style={
+              <div
+                className="personalText"
+                style={
                   isDark
                     ? { background: "#131313", border: "none" }
                     : { background: "#fff" }
@@ -286,6 +289,18 @@ const Home = () => {
             </div>
           </div>
         </div>
+      </section>
+
+      {/* how to conect us ...! */}
+
+      <section>
+        <a
+          href="https://wa.me/989944770666?text=سلام%20من%20از%20سایت%20شما%20دیدم%20و%20سوالی%20دارم"
+          target="_blank"
+          className="whatsapp-btn"
+        >
+          💬 پیام در واتساپ
+        </a>
       </section>
     </Container>
   );
