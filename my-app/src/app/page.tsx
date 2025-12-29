@@ -325,7 +325,7 @@ const Home = () => {
                 style={
                   isDark
                     ? { background: "#fafafa" }
-                    : { background: "#808080", color: "#fff" }
+                    : { background: "#808080", color: "#fff" }  
                 }
               >
                 <div className="contact-icon" id="sms-icon">
