@@ -18,3 +18,14 @@
   border: 1px solid #000;
 }
 
+.varibelText h1 {
+  animation: textLine 10s ease-in infinite;
+}
+
+@keyframes textLine {
+  0% {transform: translateY(0%);}
+  25% {transform: translateY(-100%);}
+  50% {transform: translateY(-200%);}
+  75% {transform: translateY(-300%);}
+  100% {transform: translateY(0%);}
+}
