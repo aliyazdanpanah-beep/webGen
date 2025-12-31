@@ -19,8 +19,6 @@
 }
 
 .varibelText h1 {
-  font-weight: normal;
-  font-size: 30px;
   animation: textLine 10s ease-in infinite;
 }
 
