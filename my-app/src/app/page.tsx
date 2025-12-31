@@ -7,7 +7,7 @@ import Link from "next/link";
 const Home = () => {
   const { isDark } = useThem();
   return (
-    <Container>
+    <section className="homePage">
       <section
         className="personal"
         style={
@@ -387,7 +387,7 @@ const Home = () => {
           </div>
         </div>
       </section>
-    </Container>
+    </section>
   );
 };
 
