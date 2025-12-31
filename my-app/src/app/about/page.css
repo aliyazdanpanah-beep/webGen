@@ -15,10 +15,12 @@
   height: 35px;
   width: 600px;
   display: flex;
-  border: 1px solid #000;
+  overflow: hidden;
 }
 
 .varibelText h1 {
+  font-weight: normal;
+  font-size: 30px;
   animation: textLine 10s ease-in infinite;
 }
 

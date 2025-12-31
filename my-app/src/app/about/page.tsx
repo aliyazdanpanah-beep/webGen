@@ -18,7 +18,9 @@ const About = () => {
           <div className="fixedText">
             <h1>We are doing </h1>
           </div>
-          <div className="varibelText">
+          <div className="varibelText"
+            style={isDark? {color: '#ff4500'} : {color: '#000'}}
+          >
             <h1>Developed Web</h1>
             <h1>Backend developping</h1>
             <h1>Frontend developping</h1>
