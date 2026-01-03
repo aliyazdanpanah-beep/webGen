@@ -31,15 +31,21 @@ const Home = () => {
           <div className="personalInfo">
             {isPars ? (
               <h1 style={isDark ? { color: "#fff" } : { color: "#000" }}>
-                خدمات طراحی سایت وب‌جن
+               خدمات طراحی و توسئه وب سایت وب‌جن
               </h1>
             ) : (
               <h1>Introducing My Personal Brand</h1>
             )}
-            <p style={isDark ? { color: "#fff" } : { color: "#808080" }}>
+            {isPars ? (
+              <p style={isDark ? { color: "#fff" } : { color: "#808080" }}>
+              به وب‌جن خوش اومدی در ادامه خدمات طراحی و توسعه انواع وب‌ سایت ها به شما نشان داده میشوند
+            </p>
+            ) : (
+              <p style={isDark ? { color: "#fff" } : { color: "#808080" }}>
               Welcome to my personal website, where I showcase my expertise,
               services
             </p>
+            )}
             <button className="personal-btn">Get in Touch</button>
 
             <div className="personal-items">

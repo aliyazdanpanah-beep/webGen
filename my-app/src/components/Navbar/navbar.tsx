@@ -49,7 +49,13 @@ const Navbar = () => {
                   </div>
                 </Link>
               ))}
-              <span onClick={change}>Persion</span>
+              <span onClick={change}>
+                {isPars ? (
+                  <p>English</p>
+                ) : (
+                  <p>Persion</p>
+                )}
+              </span>
               <span className="toggle" onClick={ToggleThem}>
                 {isDark ? (
                   <svg
