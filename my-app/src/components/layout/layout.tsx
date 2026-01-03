@@ -2,6 +2,7 @@
 
 import { ThemContext, ThemProvider } from "@/context/toggle/toggle";
 import Navbar from "../Navbar/navbar";
+import { LangugeProvider, ParsContext } from "@/context/languge/lanContext";
 
 interface IChildrenProp {
   children: React.ReactNode;
@@ -10,8 +11,10 @@ interface IChildrenProp {
 const Layout = ({ children }: IChildrenProp) => {
   return (
     <ThemProvider>
-      <Navbar />
-      {children}
+      <LangugeProvider>
+        <Navbar />
+        {children}
+      </LangugeProvider>
     </ThemProvider>
   );
 };

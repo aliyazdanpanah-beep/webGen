@@ -12,7 +12,7 @@ export interface lanContext {
 
 export const ParsContext = createContext<lanContext | undefined>(undefined);
 
-export const ThemProvider = ({ children }: languge) => {
+export const LangugeProvider = ({ children }: languge) => {
   const [isPars, setIsPars] = useState(false);
 
   const change = () => {
