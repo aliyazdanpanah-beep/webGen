@@ -29,13 +29,13 @@ const Home = () => {
           ></div>
 
           <div className="personalInfo">
-            <h1 style={isDark ? { color: "#fff" } : { color: "#000" }}>
-              {isPars ? (
-                <h1>خدمات طراحی سایت وب‌جن</h1>
-              ) : (
-                <h1>Introducing My Personal Brand</h1>
-              )}
-            </h1>
+            {isPars ? (
+              <h1 style={isDark ? { color: "#fff" } : { color: "#000" }}>
+                خدمات طراحی سایت وب‌جن
+              </h1>
+            ) : (
+              <h1>Introducing My Personal Brand</h1>
+            )}
             <p style={isDark ? { color: "#fff" } : { color: "#808080" }}>
               Welcome to my personal website, where I showcase my expertise,
               services
