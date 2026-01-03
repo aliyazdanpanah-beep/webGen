@@ -3,9 +3,11 @@ import Container from "@/components/container/container";
 import "./home.css";
 import { useThem } from "@/context/toggle/toggle";
 import Link from "next/link";
+import { usePars } from "@/context/languge/lanContext";
 
 const Home = () => {
   const { isDark } = useThem();
+  const { isPars } = usePars();
   return (
     <section className="homePage">
       <section
@@ -28,7 +30,11 @@ const Home = () => {
 
           <div className="personalInfo">
             <h1 style={isDark ? { color: "#fff" } : { color: "#000" }}>
-              Introducing My Personal Brand
+              {isPars ? (
+                <h1>خدمات طراحی سایت وب‌جن</h1>
+              ) : (
+                <h1>Introducing My Personal Brand</h1>
+              )}
             </h1>
             <p style={isDark ? { color: "#fff" } : { color: "#808080" }}>
               Welcome to my personal website, where I showcase my expertise,

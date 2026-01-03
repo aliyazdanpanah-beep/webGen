@@ -4,14 +4,15 @@ import "./navbar.css";
 import Container from "../container/container";
 import { useContext } from "react";
 import { ThemContext, useThem } from "@/context/toggle/toggle";
+import { usePars } from "@/context/languge/lanContext";
 
 const Navbar = () => {
   const { ToggleThem, isDark } = useThem();
+  const {change, isPars} = usePars()
 
   const Nav = [
     { title: "Home", href: "/" },
     { title: "About", href: "/about" },
-    { title: "Service", href: "/service" },
   ];
 
   return (
@@ -44,11 +45,11 @@ const Navbar = () => {
                     className="NavText"
                     style={isDark ? { color: "#fff" } : { color: "#000" }}
                   >
-                    {" "}
-                    {item.title}{" "}
+                    {item.title}
                   </div>
                 </Link>
               ))}
+              <span onClick={change}>Persion</span>
               <span className="toggle" onClick={ToggleThem}>
                 {isDark ? (
                   <svg
