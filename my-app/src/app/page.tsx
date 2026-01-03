@@ -31,20 +31,21 @@ const Home = () => {
           <div className="personalInfo">
             {isPars ? (
               <h1 style={isDark ? { color: "#fff" } : { color: "#000" }}>
-               خدمات طراحی و توسئه وب سایت وب‌جن
+                خدمات طراحی و توسئه وب سایت وب‌جن
               </h1>
             ) : (
               <h1>Introducing My Personal Brand</h1>
             )}
             {isPars ? (
               <p style={isDark ? { color: "#fff" } : { color: "#808080" }}>
-              به وب‌جن خوش اومدی در ادامه خدمات طراحی و توسعه انواع وب‌ سایت ها به شما نشان داده میشوند
-            </p>
+                به وب‌جن خوش اومدی در ادامه خدمات طراحی و توسعه انواع وب‌ سایت
+                ها به شما نشان داده میشوند
+              </p>
             ) : (
               <p style={isDark ? { color: "#fff" } : { color: "#808080" }}>
-              Welcome to my personal website, where I showcase my expertise,
-              services
-            </p>
+                Welcome to my personal website, where I showcase my expertise,
+                services
+              </p>
             )}
             <button className="personal-btn">Get in Touch</button>
 
@@ -70,12 +71,20 @@ const Home = () => {
                   </svg>
                 </div>
                 <div className="part">
+                  {isPars ? (
+                    <h4>با وب‌جن کسب و کار خود را توصعه و گسترش دهید</h4>
+                  ) : (
                   <h4>Empowering Individuals and Businesses</h4>
-                  <p>
+                  )}
+                  {isPars ? (
+                    <p>با وب‌جن میتوانید برای کسب و کار خود وب سایت های مختلفی طراحی کنید و از رقیب های تان جلوتر باشید در وب‌جن ما چگونگی این را به شما خواهیم گفت</p>
+                  ) : (
+                    <p>
                     As an experienced professional, I leverage my diverse skills
                     and knowledge to deliver tailored solutions that address
                     your unique
                   </p>
+                  )}
                 </div>
               </div>
               <div
@@ -99,11 +108,18 @@ const Home = () => {
                   </svg>
                 </div>
                 <div className="part">
-                  <h4>About Me</h4>
-                  <p>
-                    I am a passionate and driven individual dedicated to
-                    empowering others
-                  </p>
+                  {isPars ? <h4>درباره وب‌جن</h4> : <h4>About us</h4>}
+                  {isPars ? (
+                    <p>
+                      وب‌جن یک تیم معتبر طراحی و توصع وب سایت هست که برنام
+                      نویسان زیادی شبانه روز درحال فعالیت برای آن میباشند
+                    </p>
+                  ) : (
+                    <p>
+                      I am a passionate and driven individual dedicated to
+                      empowering others
+                    </p>
+                  )}
                 </div>
               </div>
               <div
@@ -127,11 +143,19 @@ const Home = () => {
                   </svg>
                 </div>
                 <div className="part">
+                  {isPars ? (
+                    <h4>دیجیتال مارکتینگ</h4>
+                  ) : (
                   <h4>Digital Marketing</h4>
-                  <p>
+                  )}
+                  {isPars ? (
+                    <p>ما در وب‌‌جن خدمات دیجیتال مارکتینگ و توسعه کسب و کار های مختلفی را برنامه ریزی و هدایت میکنیم</p>
+                  ) : (
+                     <p>
                     Elevate your online presence and reach with our data-driven
                     digital marketing strategies
                   </p>
+                  )}
                 </div>
               </div>
             </div>
