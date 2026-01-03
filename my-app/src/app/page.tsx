@@ -309,7 +309,8 @@ const Home = () => {
             id="contact-subtitle"
             style={isDark ? { color: "#fff" } : { color: "#808080" }}
           >
-            choose a way for conecting us our team availble at 24-hour we are here call us
+            choose a way for conecting us our team availble at 24-hour we are
+            here call us
           </p>
 
           <div id="contact-ways">
@@ -325,7 +326,7 @@ const Home = () => {
                 style={
                   isDark
                     ? { background: "#fafafa" }
-                    : { background: "#808080", color: "#fff" }  
+                    : { background: "#808080", color: "#fff" }
                 }
               >
                 <div className="contact-icon" id="sms-icon">
