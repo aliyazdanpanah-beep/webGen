@@ -1,6 +1,5 @@
 "use client";
-import Container from "@/components/container/container";
-import "./home.css";
+import "./home.css"
 import { useThem } from "@/context/toggle/toggle";
 import Link from "next/link";
 import { usePars } from "@/context/languge/lanContext";
