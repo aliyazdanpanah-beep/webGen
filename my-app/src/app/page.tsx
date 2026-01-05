@@ -43,6 +43,7 @@ const Home = () => {
 
             <div className="personal-items">
               <div
+                data-aos="fade-left"
                 className="personalText"
                 style={
                   isDark
@@ -85,6 +86,7 @@ const Home = () => {
                 </div>
               </div>
               <div
+                data-aos="fade-left"
                 className="personalText"
                 style={
                   isDark
@@ -121,6 +123,7 @@ const Home = () => {
                 </div>
               </div>
               <div
+                data-aos="fade-left"
                 className="personalText"
                 style={
                   isDark
@@ -174,10 +177,10 @@ const Home = () => {
       >
         <div className="EXWrapper">
           <div className="exprinceText">
-            {isPars ? <h1>پروژه های وب جن</h1> : <h1>our Exprince</h1>}
+            {isPars ? <h1 data-aos="fade-right">پروژه های وب جن</h1> : <h1 data-aos="fade-right">our Exprince</h1>}
 
             {isPars ? (
-              <p style={isDark ? { color: "#fff" } : { color: "#808080" }}>
+              <p data-aos="fade-right" style={isDark ? { color: "#fff" } : { color: "#808080" }}>
                 در هسته خدمات ما، درک عمیقی از چشم‌انداز دیجیتالِ همواره در حال
                 تکامل نهفته است. ما از قافله عقب نمی‌مانیم، پیوسته مهارت‌های خود
                 را بهبود می‌بخشیم و جدیدترین تکنیک‌ها را به کار می‌گیریم تا
@@ -185,7 +188,7 @@ const Home = () => {
                 می‌یابند.
               </p>
             ) : (
-              <p style={isDark ? { color: "#fff" } : { color: "#808080" }}>
+              <p data-aos="fade-right" style={isDark ? { color: "#fff" } : { color: "#808080" }}>
                 At the core of our services lies a deep understanding of the
                 ever-evolving digital landscape. We stay ahead of the curve,
                 continuously refining our skills and adopting the latest
@@ -199,32 +202,32 @@ const Home = () => {
             <div className="exprinceItem">
               <div className="exprinceItamValue">
                 <div className="item-box">
-                  {isPars ? <h3>طراحی وب</h3> : <h3>Web Design</h3>}
-                  {isPars ? <p>برندسازی</p> : <p>Branding</p>}
+                  {isPars ? <h3 data-aos="fade-up">طراحی وب</h3> : <h3 data-aos="fade-up">Web Design</h3>}
+                  {isPars ? <p data-aos="fade-up">برندسازی</p> : <p data-aos="fade-up">Branding</p>}
                 </div>
                 <div className="item-box">
-                  {isPars ? <h3>استراتژی</h3> : <h3>Strategy</h3>}
-                  {isPars ? <p>پیاده‌سازی</p> : <p>Implementation</p>}
+                  {isPars ? <h3 data-aos="fade-left">استراتژی</h3> : <h3 data-aos="fade-left">Strategy</h3>}
+                  {isPars ? <p data-aos="fade-left">پیاده‌سازی</p> : <p data-aos="fade-left">Implementation</p>}
                 </div>
               </div>
               <div className="exprinceItamValue">
                 <div className="item-box">
                   {isPars ? (
-                    <h3>دیجیتال مارکتینگ</h3>
+                    <h3 data-aos="fade-up">دیجیتال مارکتینگ</h3>
                   ) : (
-                    <h3>Digital Marketing</h3>
+                    <h3 data-aos="fade-up">Digital Marketing</h3>
                   )}
-                  {isPars ? <p>مشاوره</p> : <p>Consulting</p>}
+                  {isPars ? <p data-aos="fade-up">مشاوره</p> : <p data-aos="fade-up">Consulting</p>}
                 </div>
                 <div className="item-box">
-                  {isPars ? <h3>پشتیبانی</h3> : <h3>Support</h3>}
-                  {isPars ? <p>دسرسی ۲۴ ساعته</p> : <p>can call 24 H</p>}
+                  {isPars ? <h3 data-aos="fade-left">پشتیبانی</h3> : <h3 data-aos="fade-left">Support</h3>}
+                  {isPars ? <p data-aos="fade-left">دسرسی ۲۴ ساعته</p> : <p data-aos="fade-left">can call 24 H</p>}
                 </div>
               </div>
             </div>
           </div>
 
-          <div className="exprinceImage"></div>
+          <div className="exprinceImage" data-aos="fade-up-left"></div>
         </div>
       </section>
 
