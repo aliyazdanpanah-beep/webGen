@@ -1,0 +1,27 @@
+.flag {
+  width: 40px;
+  height: 40px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  cursor: pointer;
+  border-radius: 50px;
+  position: fixed;
+  right: 15;
+  bottom: 15;
+}
+
+.english-flag {
+  background-image: url(https://img.freepik.com/free-photo/union-jack-flag-background_1048-6002.jpg?semt=ais_hybrid&w=740&q=80);
+}
+
+.iranian-flag {
+  background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Flag_of_Iran.svg/330px-Flag_of_Iran.svg.png);
+}
+
+@media (max-width: 768px) {
+  .flag {
+    width: 35px;
+    height: 35px;
+  }
+}
