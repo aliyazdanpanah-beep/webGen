@@ -1,31 +1,22 @@
-.AboutWrapper {
+.AboutContainer {
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-.Wrapper {
+.wrapper {
+  width: 100%;
+  padding: 0 20px;
+}
+
+.aboutSection {
   display: flex;
   align-items: center;
   justify-content: center;
+  width: 100%;
 }
 
-.animationLine {
-  gap: 20px;
-  height: 35px;
-  width: 600px;
-  display: flex;
-  overflow: hidden;
-}
-
-.varibelText h1 {
-  animation: textLine 10s ease-in infinite;
-}
-
-@keyframes textLine {
-  0% {transform: translateY(0%);}
-  25% {transform: translateY(-100%);}
-  50% {transform: translateY(-200%);}
-  75% {transform: translateY(-300%);}
-  100% {transform: translateY(0%);}
+.about {
+  width: 100%;
+  text-align: center;
 }
