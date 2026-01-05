@@ -26,7 +26,30 @@ const About = () => {
                     "url(https://digitaloft.co.uk/wp-content/uploads/2023/11/about-us.png)",
                 }}
               ></div>
-              <div className="aboutBase"></div>
+              <div style={{ textAlign: "center" }} className="aboutBase">
+                {isPars ? <h1>درباره ما</h1> : <h1>How are we</h1>}
+
+                {isPars ? (
+                  <p style={isDark ? { color: "#808080" } : { color: "#000" }}>
+                    در وب‌جن تنها وضیفه ما انجام پروژه های طراحی سایت و گسترش
+                    آنها میباشد که با رضایت و نظارت شما دوست عزیز صورت میگیرد.
+                    در وب‌جن تیمی از برنامه نویس ها به صورت شبانه روز درحال
+                    انجام کار بر روی پروژه ها میباشند. طراحی وب سایت های مدرن و
+                    ریپانسیو با سئو بالا توست تکنلوژی های روز دنیا بخش کوچک و
+                    بسیار قابل انعتاف از خدمات ما میباشد
+                  </p>
+                ) : (
+                  <p style={isDark ? { color: "#808080" } : { color: "#000" }}>
+                    At Webjen, our only job is to carry out website design and
+                    development projects, which are carried out with your
+                    consent and supervision, dear friend. At Webjen, a team of
+                    programmers are working on projects day and night. Designing
+                    modern and responsive websites with high SEO using the
+                    latest technologies is a small and very flexible part of our
+                    services.
+                  </p>
+                )}
+              </div>
             </div>
           </section>
         </div>
