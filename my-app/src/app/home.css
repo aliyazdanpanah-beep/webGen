@@ -872,3 +872,17 @@
 a {
   text-decoration: none;
 }
+
+.exprinceImage {
+  background-image: url(https://img.freepik.com/free-photo/ui-ux-representations-with-laptop_23-2150201871.jpg?semt=ais_hybrid&w=740&q=80);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.personalImage {
+  background-image: url(https://www.careersingovernment.com/tools/wp-content/uploads/2017/01/personal-brand-1000x675.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}

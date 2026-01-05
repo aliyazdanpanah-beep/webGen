@@ -21,11 +21,7 @@ const Home = () => {
         <div className="personal-container">
           <div
             className="personalImage"
-            style={
-              isDark
-                ? { background: "#fafafa", color: "#000" }
-                : { background: "#131313", color: "#fff" }
-            }
+    
           ></div>
 
           <div className="personalInfo">
@@ -74,16 +70,20 @@ const Home = () => {
                   {isPars ? (
                     <h4>با وب‌جن کسب و کار خود را توصعه و گسترش دهید</h4>
                   ) : (
-                  <h4>Empowering Individuals and Businesses</h4>
+                    <h4>Empowering Individuals and Businesses</h4>
                   )}
                   {isPars ? (
-                    <p>با وب‌جن میتوانید برای کسب و کار خود وب سایت های مختلفی طراحی کنید و از رقیب های تان جلوتر باشید در وب‌جن ما چگونگی این را به شما خواهیم گفت</p>
+                    <p>
+                      با وب‌جن میتوانید برای کسب و کار خود وب سایت های مختلفی
+                      طراحی کنید و از رقیب های تان جلوتر باشید در وب‌جن ما
+                      چگونگی این را به شما خواهیم گفت
+                    </p>
                   ) : (
                     <p>
-                    As an experienced professional, I leverage my diverse skills
-                    and knowledge to deliver tailored solutions that address
-                    your unique
-                  </p>
+                      As an experienced professional, I leverage my diverse
+                      skills and knowledge to deliver tailored solutions that
+                      address your unique
+                    </p>
                   )}
                 </div>
               </div>
@@ -146,15 +146,18 @@ const Home = () => {
                   {isPars ? (
                     <h4>دیجیتال مارکتینگ</h4>
                   ) : (
-                  <h4>Digital Marketing</h4>
+                    <h4>Digital Marketing</h4>
                   )}
                   {isPars ? (
-                    <p>ما در وب‌‌جن خدمات دیجیتال مارکتینگ و توسعه کسب و کار های مختلفی را برنامه ریزی و هدایت میکنیم</p>
+                    <p>
+                      ما در وب‌‌جن خدمات دیجیتال مارکتینگ و توسعه کسب و کار های
+                      مختلفی را برنامه ریزی و هدایت میکنیم
+                    </p>
                   ) : (
-                     <p>
-                    Elevate your online presence and reach with our data-driven
-                    digital marketing strategies
-                  </p>
+                    <p>
+                      Elevate your online presence and reach with our
+                      data-driven digital marketing strategies
+                    </p>
                   )}
                 </div>
               </div>
@@ -211,7 +214,7 @@ const Home = () => {
 
           <div
             className="exprinceImage"
-            style={isDark ? { background: "#fff" } : { background: "#131313" }}
+            
           ></div>
         </div>
       </section>
