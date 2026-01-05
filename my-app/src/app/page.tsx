@@ -173,46 +173,88 @@ const Home = () => {
       >
         <div className="EXWrapper">
           <div className="exprinceText">
-            <h1>our Exprince</h1>
+            {isPars ? <h1>پروژه های وب جن</h1> : <h1>our Exprince</h1>}
 
-            <p style={isDark ? { color: "#fff" } : { color: "#808080" }}>
-              At the core of our services lies a deep understanding of the
-              ever-evolving digital landscape. We stay ahead of the curve,
-              continuously refining our skills and adopting the latest
-              techniques to ensure our clients consistently achieve their
-              objectives
-            </p>
+            {isPars ? (
+              <p style={isDark ? { color: "#fff" } : { color: "#808080" }}>
+                در هسته خدمات ما، درک عمیقی از چشم‌انداز دیجیتالِ همواره در حال
+                تکامل نهفته است. ما از قافله عقب نمی‌مانیم، پیوسته مهارت‌های خود
+                را بهبود می‌بخشیم و جدیدترین تکنیک‌ها را به کار می‌گیریم تا
+                اطمینان حاصل کنیم که مشتریان ما به طور مداوم به اهداف خود دست
+                می‌یابند.
+              </p>
+            ) : (
+              <p style={isDark ? { color: "#fff" } : { color: "#808080" }}>
+                At the core of our services lies a deep understanding of the
+                ever-evolving digital landscape. We stay ahead of the curve,
+                continuously refining our skills and adopting the latest
+                techniques to ensure our clients consistently achieve their
+                objectives
+              </p>
+            )}
 
             <button className="BTN">Explore Now</button>
 
             <div className="exprinceItem">
               <div className="exprinceItamValue">
                 <div className="item-box">
+                  {isPars ? (
+                    <h3>طراحی وب</h3>
+                  ) : 
+                  (
                   <h3>Web Design</h3>
+                  )}
+                  {isPars ? (
+                    <p>برندسازی</p>
+                  ) : (
                   <p>Branding</p>
+                  )}
                 </div>
                 <div className="item-box">
-                  <h3>Strategy</h3>
+                  {isPars ? (
+                    <h3>استراتژی</h3>
+                  ) : (
+                    <h3>Strategy</h3>
+                  )}
+                  {isPars ? (
+                    <p>پیاده‌سازی</p>
+                  ) : (
                   <p>Implementation</p>
+                  )}
                 </div>
               </div>
               <div className="exprinceItamValue">
                 <div className="item-box">
+                  {isPars ? (
+                    <h3>دیجیتال مارکتینگ</h3>
+                  ) : (
                   <h3>Digital Marketing</h3>
+
+                  )}
+                  {isPars ? (
+                    <p>مشاوره</p>
+                  ) : (
                   <p>Consulting</p>
+
+                  )}
                 </div>
                 <div className="item-box">
+                {isPars ? (
+                  <h3>پشتیبانی</h3>
+                ) : (
                   <h3>Support</h3>
+                )}
+                {isPars ? (
+                  <p>دسرسی ۲۴ ساعته</p>
+                ) : (
                   <p>can call 24 H</p>
+                )}
                 </div>
               </div>
             </div>
           </div>
 
-          <div
-            className="exprinceImage"
-            
-          ></div>
+          <div className="exprinceImage"></div>
         </div>
       </section>
 
