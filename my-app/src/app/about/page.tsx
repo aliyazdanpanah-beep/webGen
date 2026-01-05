@@ -40,7 +40,7 @@ const About = () => {
                     بسیار قابل انعتاف از خدمات ما میباشد
                   </p>
                 ) : (
-                  <p data-aos="fade-up" style={isDark ? { color: "#808080" } : { color: "#000" }}>
+                  <p data-aos="fade-up" style={isDark ? { color: "#808080" } : { color: "#808080" }}>
                     At Webjen, our only job is to carry out website design and
                     development projects, which are carried out with your
                     consent and supervision, dear friend. At Webjen, a team of
