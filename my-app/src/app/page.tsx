@@ -283,11 +283,21 @@ const Home = () => {
                   </svg>
                 </div>
                 <div className="part">
+                  {isPars ? (
+                    <h4>طراحی</h4>
+                  ) : (
                   <h4>Design</h4>
-                  <p>
+                  )}
+                  {isPars ? (
+                    <p>
+                      تیم طراحان با استعداد ما، تجربیات دیجیتالی خیره‌کننده و کاربرپسندی را خلق می‌کنند.
+                    </p>
+                  ) : (
+                    <p>
                     Our team of talented designers crafts visually stunning and
                     user-friendly digital experiences
                   </p>
+                  )}
                 </div>
               </div>
 
@@ -312,11 +322,22 @@ const Home = () => {
                   </svg>
                 </div>
                 <div className="part">
+                  {isPars? (
+                    <h4>برندسازی</h4>
+                  ) : (
                   <h4>Branding</h4>
-                  <p>
+
+                  )}
+                  {isPars ? (
+                    <p>
+                      هویت برند خود را با خدمات برندسازی استراتژیک ما ارتقا دهید. ما به شما کمک خواهیم کرد تا منحصر به فرد بودن خود را تعریف کنید.
+                    </p>
+                  ) : (
+                     <p>
                     Elevate your brand identity with our strategic branding
                     services. We'll help you define your unique
                   </p>
+                  )}
                 </div>
               </div>
 
@@ -341,11 +362,18 @@ const Home = () => {
                   </svg>
                 </div>
                 <div className="part">
-                  <h4>Digital Marketing</h4>
-                  <p>
-                    Our data-driven digital marketing strategies ensure your
-                    online presence reaches and resonates
-                  </p>
+                  {isPars? (
+                    <h4>تحویل پروژه</h4>
+                  ) : (
+                    <h4>Project delivery</h4>
+                  )}
+                  {isPars ? (
+                    <p>
+                      با ما در سریع ترین زمان ممکن وب سایت خود را طراحی و یا گسترش و توصعه دهید 
+                    </p>
+                  ) : (
+                    <p>Design or develop your website with us as quickly as possible.</p>
+                  )}
                 </div>
               </div>
             </div>
