@@ -393,19 +393,31 @@ const Home = () => {
         }
       >
         <div id="contact-container">
+          {isPars ? (
+            <h1 id="contact-title">تماس باما</h1>
+          ) : (
           <h1 id="contact-title">How to Connect Us</h1>
-          <p
+          )}
+          {isPars ? (
+            <p 
+            id="contact-subtitle"
+            style={isDark ? { color: "#fff" } : { color: "#808080" }}
+            >
+              راهی برای ارتباط با ما انتخاب کنید. تیم ما 24 ساعته در دسترس است. با ما تماس بگیرید.
+            </p>
+          ) : (
+            <p
             id="contact-subtitle"
             style={isDark ? { color: "#fff" } : { color: "#808080" }}
           >
             choose a way for conecting us our team availble at 24-hour we are
             here call us
           </p>
-
+          )}
           <div id="contact-ways">
             <Link
               href={
-                "sms:+989944770666?body=سلام%20این%20یک%20پیام%20پیش%20فرض%20است"
+                "sms:+989944770666?body=سلام راجب طراحی وب سایت خودم نیاز به مشاوره دارم"
               }
               id="sms-link"
             >
@@ -441,7 +453,7 @@ const Home = () => {
 
             <Link
               href={
-                "https://wa.me/989944770666?text=سلام%20من%20از%20سایت%20شما%20دیدم%20و%20سوالی%20دارم"
+                "https://wa.me/989944770666?text=سلام راجب طراحی وب سایت خودم به مشاوره نیاز دارم"
               }
               id="whatsapp-link"
             >
