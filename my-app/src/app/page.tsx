@@ -19,10 +19,7 @@ const Home = () => {
         }
       >
         <div className="personal-container">
-          <div
-            className="personalImage"
-    
-          ></div>
+          <div className="personalImage"></div>
 
           <div className="personalInfo">
             {isPars ? (
