@@ -20,6 +20,7 @@ const About = () => {
           <section className="about">
             <div className="aboutPart">
               <div
+              data-aos="fade-up-right"
                 className="aboutBase"
                 style={{
                   backgroundImage:
@@ -27,10 +28,10 @@ const About = () => {
                 }}
               ></div>
               <div style={{ textAlign: "center" }} className="aboutBase">
-                {isPars ? <h1>درباره ما</h1> : <h1>How are we</h1>}
+                {isPars ? <h1 data-aos="fade-up-left">درباره ما</h1> : <h1 data-aos="fade-up-left">How are we</h1>}
 
                 {isPars ? (
-                  <p style={isDark ? { color: "#808080" } : { color: "#000" }}>
+                  <p data-aos="zoom-in-right" style={isDark ? { color: "#808080" } : { color: "#000" }}>
                     در وب‌جن تنها وضیفه ما انجام پروژه های طراحی سایت و گسترش
                     آنها میباشد که با رضایت و نظارت شما دوست عزیز صورت میگیرد.
                     در وب‌جن تیمی از برنامه نویس ها به صورت شبانه روز درحال
@@ -39,7 +40,7 @@ const About = () => {
                     بسیار قابل انعتاف از خدمات ما میباشد
                   </p>
                 ) : (
-                  <p style={isDark ? { color: "#808080" } : { color: "#000" }}>
+                  <p data-aos="fade-up" style={isDark ? { color: "#808080" } : { color: "#000" }}>
                     At Webjen, our only job is to carry out website design and
                     development projects, which are carried out with your
                     consent and supervision, dear friend. At Webjen, a team of
