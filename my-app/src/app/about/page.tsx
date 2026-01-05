@@ -23,7 +23,7 @@ const About = () => {
                 className="aboutBase"
                 style={{
                   backgroundImage:
-                    "url(https://digitaloft.co.uk/wp-content/uploads/2023/11/about-us.png)",
+                    "url(https://svmsolutions.com/wp-content/uploads/2020/01/converting-about-us-page.jpg)",
                 }}
               ></div>
               <div style={{ textAlign: "center" }} className="aboutBase">
