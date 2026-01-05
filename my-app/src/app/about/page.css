@@ -2,13 +2,15 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 100dvh;
+  min-height: 100dvh;
   padding: 20px 0;
 }
 
 .wrapper {
   width: 100%;
+  max-width: 1200px;
   padding: 0 20px;
+  margin: 0 auto;
 }
 
 .aboutSection {
@@ -26,27 +28,38 @@
   display: flex;
   flex-wrap: wrap;
   margin: 10px 0;
-  align-items: center;
+  align-items: stretch;
   justify-content: space-around;
+  gap: 30px;
 }
 
 .aboutBase {
-  flex-wrap: 1;
-  width: 45%;
+  flex: 1 1 45%;
+  min-width: 300px;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .aboutBase:nth-child(1) {
   border-radius: 15px;
   height: 500px;
+  min-height: 300px;
+}
+
+.aboutBase:nth-child(2) {
+  padding: 20px;
+  box-sizing: border-box;
 }
 
 .aboutBase h1 {
   font-size: 3.5rem; 
   font-weight: normal;
   margin-bottom: 30px;
+  line-height: 1.2;
 }
 
 .aboutBase p {
@@ -59,15 +72,54 @@
   max-width: 90%;
 }
 
-@media(max-width: 768px) {
+/* ریسپانسیو برای تبلت */
+@media (max-width: 1024px) {
+  .aboutBase {
+    flex: 1 1 48%;
+    min-width: 280px;
+  }
+  
+  .aboutBase h1 {
+    font-size: 3rem;
+  }
+  
+  .aboutBase p {
+    font-size: 1.1rem;
+    max-width: 95%;
+  }
+}
+
+/* ریسپانسیو برای موبایل */
+@media (max-width: 768px) {
+  .AboutContainer {
+    padding: 40px 0;
+    height: auto;
+  }
+  
+  .wrapper {
+    padding: 0 15px;
+  }
+  
+  .aboutPart {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
   .aboutBase {
     width: 100%;
-    margin: 15px 0;
+    flex: 1 1 100%;
+    margin: 0 0 15px 0;
   }
-
-  /* .aboutBase:nth-child(1) {
-    height: 250px;
-  } */
+  
+  .aboutBase:nth-child(1) {
+    height: 350px;
+    order: 1;
+  }
+  
+  .aboutBase:nth-child(2) {
+    order: 2;
+    padding: 0;
+  }
   
   .aboutBase h1 {
     font-size: 2.5rem; 
@@ -77,6 +129,48 @@
   .aboutBase p {
     font-size: 1rem;
     line-height: 1.8;
-    max-width: 95%;
+    max-width: 100%;
+    padding: 0 10px;
+  }
+}
+
+/* ریسپانسیو برای موبایل‌های کوچک */
+@media (max-width: 480px) {
+  .AboutContainer {
+    padding: 30px 0;
+  }
+  
+  .wrapper {
+    padding: 0 10px;
+  }
+  
+  .aboutBase:nth-child(1) {
+    height: 250px;
+  }
+  
+  .aboutBase h1 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+  }
+  
+  .aboutBase p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    padding: 0 5px;
+  }
+}
+
+/* ریسپانسیو برای لنداسکیپ موبایل */
+@media (max-width: 768px) and (orientation: landscape) {
+  .AboutContainer {
+    padding: 30px 0;
+  }
+  
+  .aboutBase:nth-child(1) {
+    height: 250px;
+  }
+  
+  .aboutPart {
+    gap: 15px;
   }
 }
