@@ -198,29 +198,12 @@ const Home = () => {
             <div className="exprinceItem">
               <div className="exprinceItamValue">
                 <div className="item-box">
-                  {isPars ? (
-                    <h3>طراحی وب</h3>
-                  ) : 
-                  (
-                  <h3>Web Design</h3>
-                  )}
-                  {isPars ? (
-                    <p>برندسازی</p>
-                  ) : (
-                  <p>Branding</p>
-                  )}
+                  {isPars ? <h3>طراحی وب</h3> : <h3>Web Design</h3>}
+                  {isPars ? <p>برندسازی</p> : <p>Branding</p>}
                 </div>
                 <div className="item-box">
-                  {isPars ? (
-                    <h3>استراتژی</h3>
-                  ) : (
-                    <h3>Strategy</h3>
-                  )}
-                  {isPars ? (
-                    <p>پیاده‌سازی</p>
-                  ) : (
-                  <p>Implementation</p>
-                  )}
+                  {isPars ? <h3>استراتژی</h3> : <h3>Strategy</h3>}
+                  {isPars ? <p>پیاده‌سازی</p> : <p>Implementation</p>}
                 </div>
               </div>
               <div className="exprinceItamValue">
@@ -228,27 +211,13 @@ const Home = () => {
                   {isPars ? (
                     <h3>دیجیتال مارکتینگ</h3>
                   ) : (
-                  <h3>Digital Marketing</h3>
-
+                    <h3>Digital Marketing</h3>
                   )}
-                  {isPars ? (
-                    <p>مشاوره</p>
-                  ) : (
-                  <p>Consulting</p>
-
-                  )}
+                  {isPars ? <p>مشاوره</p> : <p>Consulting</p>}
                 </div>
                 <div className="item-box">
-                {isPars ? (
-                  <h3>پشتیبانی</h3>
-                ) : (
-                  <h3>Support</h3>
-                )}
-                {isPars ? (
-                  <p>دسرسی ۲۴ ساعته</p>
-                ) : (
-                  <p>can call 24 H</p>
-                )}
+                  {isPars ? <h3>پشتیبانی</h3> : <h3>Support</h3>}
+                  {isPars ? <p>دسرسی ۲۴ ساعته</p> : <p>can call 24 H</p>}
                 </div>
               </div>
             </div>
@@ -268,14 +237,28 @@ const Home = () => {
             : { background: "#fff", color: "#000" }
         }
       >
-        <h1 className="chooseText">Why Choose Us</h1>
-        <p
-          className="choosePar"
-          style={isDark ? { color: "#fff" } : { color: "#808080" }}
-        >
-          Our commitment to excellence, personalized approach, and track record
-          of delivering successful outcomes set us apart
-        </p>
+        {isPars ? (
+          <h1 className="chooseText">دلیل انتخاب ما</h1>
+        ) : (
+          <h1 className="chooseText">Why Choose Us</h1>
+        )}
+        {isPars ? (
+          <p
+            className="choosePar"
+            style={isDark ? { color: "#fff" } : { color: "#808080" }}
+          >
+            تعهد ما به تعالی، رویکرد شخصی‌سازی‌شده و سابقه‌ی درخشان در ارائه
+            نتایج موفقیت‌آمیز، ما را متمایز می‌کند.
+          </p>
+        ) : (
+          <p
+            className="choosePar"
+            style={isDark ? { color: "#fff" } : { color: "#808080" }}
+          >
+            Our commitment to excellence, personalized approach, and track
+            record of delivering successful outcomes set us apart
+          </p>
+        )}
         <div className="personal-container" style={{ margin: "30px 0" }}>
           <div className="personalInfo">
             <div className="personal-items">
