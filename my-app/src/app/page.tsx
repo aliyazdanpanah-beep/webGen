@@ -1,5 +1,5 @@
 "use client";
-import "./home.css"
+import "./home.css";
 import { useThem } from "@/context/toggle/toggle";
 import Link from "next/link";
 import { usePars } from "@/context/languge/lanContext";
@@ -51,10 +51,17 @@ const Home = () => {
                 }
               >
                 <div className="icon">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" className="bi bi-briefcase-fill" viewBox="0 0 16 16">
-  <path d="M6.5 1A1.5 1.5 0 0 0 5 2.5V3H1.5A1.5 1.5 0 0 0 0 4.5v1.384l7.614 2.03a1.5 1.5 0 0 0 .772 0L16 5.884V4.5A1.5 1.5 0 0 0 14.5 3H11v-.5A1.5 1.5 0 0 0 9.5 1zm0 1h3a.5.5 0 0 1 .5.5V3H6v-.5a.5.5 0 0 1 .5-.5"/>
-  <path d="M0 12.5A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5V6.85L8.129 8.947a.5.5 0 0 1-.258 0L0 6.85z"/>
-</svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    className="bi bi-briefcase-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path d="M6.5 1A1.5 1.5 0 0 0 5 2.5V3H1.5A1.5 1.5 0 0 0 0 4.5v1.384l7.614 2.03a1.5 1.5 0 0 0 .772 0L16 5.884V4.5A1.5 1.5 0 0 0 14.5 3H11v-.5A1.5 1.5 0 0 0 9.5 1zm0 1h3a.5.5 0 0 1 .5.5V3H6v-.5a.5.5 0 0 1 .5-.5" />
+                    <path d="M0 12.5A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5V6.85L8.129 8.947a.5.5 0 0 1-.258 0L0 6.85z" />
+                  </svg>
                 </div>
                 <div className="part">
                   {isPars ? (
@@ -86,10 +93,17 @@ const Home = () => {
                 }
               >
                 <div className="icon">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" className="bi bi-file-person" viewBox="0 0 16 16">
-  <path d="M12 1a1 1 0 0 1 1 1v10.755S12 11 8 11s-5 1.755-5 1.755V2a1 1 0 0 1 1-1zM4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"/>
-  <path d="M8 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
-</svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    className="bi bi-file-person"
+                    viewBox="0 0 16 16"
+                  >
+                    <path d="M12 1a1 1 0 0 1 1 1v10.755S12 11 8 11s-5 1.755-5 1.755V2a1 1 0 0 1 1-1zM4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z" />
+                    <path d="M8 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                  </svg>
                 </div>
                 <div className="part">
                   {isPars ? <h4>درباره وب‌جن</h4> : <h4>About us</h4>}
@@ -115,9 +129,16 @@ const Home = () => {
                 }
               >
                 <div className="icon">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" className="bi bi-bank2" viewBox="0 0 16 16">
-  <path d="M8.277.084a.5.5 0 0 0-.554 0l-7.5 5A.5.5 0 0 0 .5 6h1.875v7H1.5a.5.5 0 0 0 0 1h13a.5.5 0 1 0 0-1h-.875V6H15.5a.5.5 0 0 0 .277-.916zM12.375 6v7h-1.25V6zm-2.5 0v7h-1.25V6zm-2.5 0v7h-1.25V6zm-2.5 0v7h-1.25V6zM8 4a1 1 0 1 1 0-2 1 1 0 0 1 0 2M.5 15a.5.5 0 0 0 0 1h15a.5.5 0 1 0 0-1z"/>
-</svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    className="bi bi-bank2"
+                    viewBox="0 0 16 16"
+                  >
+                    <path d="M8.277.084a.5.5 0 0 0-.554 0l-7.5 5A.5.5 0 0 0 .5 6h1.875v7H1.5a.5.5 0 0 0 0 1h13a.5.5 0 1 0 0-1h-.875V6H15.5a.5.5 0 0 0 .277-.916zM12.375 6v7h-1.25V6zm-2.5 0v7h-1.25V6zm-2.5 0v7h-1.25V6zm-2.5 0v7h-1.25V6zM8 4a1 1 0 1 1 0-2 1 1 0 0 1 0 2M.5 15a.5.5 0 0 0 0 1h15a.5.5 0 1 0 0-1z" />
+                  </svg>
                 </div>
                 <div className="part">
                   {isPars ? (
@@ -251,25 +272,29 @@ const Home = () => {
                 }
               >
                 <div className="icon">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" className="bi bi-file-code-fill" viewBox="0 0 16 16">
-  <path d="M12 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2M6.646 5.646a.5.5 0 1 1 .708.708L5.707 8l1.647 1.646a.5.5 0 0 1-.708.708l-2-2a.5.5 0 0 1 0-.708zm2.708 0 2 2a.5.5 0 0 1 0 .708l-2 2a.5.5 0 0 1-.708-.708L10.293 8 8.646 6.354a.5.5 0 1 1 .708-.708"/>
-</svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    className="bi bi-file-code-fill"
+                    viewBox="0 0 16 16"
+                  >
+                    <path d="M12 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2M6.646 5.646a.5.5 0 1 1 .708.708L5.707 8l1.647 1.646a.5.5 0 0 1-.708.708l-2-2a.5.5 0 0 1 0-.708zm2.708 0 2 2a.5.5 0 0 1 0 .708l-2 2a.5.5 0 0 1-.708-.708L10.293 8 8.646 6.354a.5.5 0 1 1 .708-.708" />
+                  </svg>
                 </div>
                 <div className="part">
-                  {isPars ? (
-                    <h4>طراحی</h4>
-                  ) : (
-                  <h4>Design</h4>
-                  )}
+                  {isPars ? <h4>طراحی</h4> : <h4>Design</h4>}
                   {isPars ? (
                     <p>
-                      تیم طراحان با استعداد ما، تجربیات دیجیتالی خیره‌کننده و کاربرپسندی را خلق می‌کنند.
+                      تیم طراحان با استعداد ما، تجربیات دیجیتالی خیره‌کننده و
+                      کاربرپسندی را خلق می‌کنند.
                     </p>
                   ) : (
                     <p>
-                    Our team of talented designers crafts visually stunning and
-                    user-friendly digital experiences
-                  </p>
+                      Our team of talented designers crafts visually stunning
+                      and user-friendly digital experiences
+                    </p>
                   )}
                 </div>
               </div>
@@ -295,21 +320,18 @@ const Home = () => {
                   </svg>
                 </div>
                 <div className="part">
-                  {isPars? (
-                    <h4>برندسازی</h4>
-                  ) : (
-                  <h4>Branding</h4>
-
-                  )}
+                  {isPars ? <h4>برندسازی</h4> : <h4>Branding</h4>}
                   {isPars ? (
                     <p>
-                      هویت برند خود را با خدمات برندسازی استراتژیک ما ارتقا دهید. ما به شما کمک خواهیم کرد تا منحصر به فرد بودن خود را تعریف کنید.
+                      هویت برند خود را با خدمات برندسازی استراتژیک ما ارتقا
+                      دهید. ما به شما کمک خواهیم کرد تا منحصر به فرد بودن خود را
+                      تعریف کنید.
                     </p>
                   ) : (
-                     <p>
-                    Elevate your brand identity with our strategic branding
-                    services. We'll help you define your unique
-                  </p>
+                    <p>
+                      Elevate your brand identity with our strategic branding
+                      services. We'll help you define your unique
+                    </p>
                   )}
                 </div>
               </div>
@@ -323,22 +345,29 @@ const Home = () => {
                 }
               >
                 <div className="icon">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" className="bi bi-truck-flatbed" viewBox="0 0 16 16">
-  <path d="M11.5 4a.5.5 0 0 1 .5.5V5h1.02a1.5 1.5 0 0 1 1.17.563l1.481 1.85a1.5 1.5 0 0 1 .329.938V10.5a1.5 1.5 0 0 1-1.5 1.5H14a2 2 0 1 1-4 0H5a2 2 0 1 1-4 0 1 1 0 0 1-1-1v-1h11V4.5a.5.5 0 0 1 .5-.5M3 11a1 1 0 1 0 0 2 1 1 0 0 0 0-2m9 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2m1.732 0h.768a.5.5 0 0 0 .5-.5V8.35a.5.5 0 0 0-.11-.312l-1.48-1.85A.5.5 0 0 0 13.02 6H12v4a2 2 0 0 1 1.732 1"/>
-</svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    className="bi bi-truck-flatbed"
+                    viewBox="0 0 16 16"
+                  >
+                    <path d="M11.5 4a.5.5 0 0 1 .5.5V5h1.02a1.5 1.5 0 0 1 1.17.563l1.481 1.85a1.5 1.5 0 0 1 .329.938V10.5a1.5 1.5 0 0 1-1.5 1.5H14a2 2 0 1 1-4 0H5a2 2 0 1 1-4 0 1 1 0 0 1-1-1v-1h11V4.5a.5.5 0 0 1 .5-.5M3 11a1 1 0 1 0 0 2 1 1 0 0 0 0-2m9 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2m1.732 0h.768a.5.5 0 0 0 .5-.5V8.35a.5.5 0 0 0-.11-.312l-1.48-1.85A.5.5 0 0 0 13.02 6H12v4a2 2 0 0 1 1.732 1" />
+                  </svg>
                 </div>
                 <div className="part">
-                  {isPars? (
-                    <h4>تحویل پروژه</h4>
-                  ) : (
-                    <h4>Project delivery</h4>
-                  )}
+                  {isPars ? <h4>تحویل پروژه</h4> : <h4>Project delivery</h4>}
                   {isPars ? (
                     <p>
-                      با ما در سریع ترین زمان ممکن وب سایت خود را طراحی و یا گسترش و توصعه دهید 
+                      با ما در سریع ترین زمان ممکن وب سایت خود را طراحی و یا
+                      گسترش و توصعه دهید
                     </p>
                   ) : (
-                    <p>Design or develop your website with us as quickly as possible.</p>
+                    <p>
+                      Design or develop your website with us as quickly as
+                      possible.
+                    </p>
                   )}
                 </div>
               </div>
@@ -362,23 +391,24 @@ const Home = () => {
           {isPars ? (
             <h1 id="contact-title">تماس باما</h1>
           ) : (
-          <h1 id="contact-title">How to Connect Us</h1>
+            <h1 id="contact-title">How to Connect Us</h1>
           )}
           {isPars ? (
-            <p 
-            id="contact-subtitle"
-            style={isDark ? { color: "#fff" } : { color: "#808080" }}
+            <p
+              id="contact-subtitle"
+              style={isDark ? { color: "#fff" } : { color: "#808080" }}
             >
-              راهی برای ارتباط با ما انتخاب کنید. تیم ما 24 ساعته در دسترس است. با ما تماس بگیرید.
+              راهی برای ارتباط با ما انتخاب کنید. تیم ما 24 ساعته در دسترس است.
+              با ما تماس بگیرید.
             </p>
           ) : (
             <p
-            id="contact-subtitle"
-            style={isDark ? { color: "#fff" } : { color: "#808080" }}
-          >
-            choose a way for conecting us our team availble at 24-hour we are
-            here call us
-          </p>
+              id="contact-subtitle"
+              style={isDark ? { color: "#fff" } : { color: "#808080" }}
+            >
+              choose a way for conecting us our team availble at 24-hour we are
+              here call us
+            </p>
           )}
           <div id="contact-ways">
             <Link
