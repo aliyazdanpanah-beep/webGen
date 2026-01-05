@@ -399,7 +399,6 @@ const Home = () => {
       {/* how to conect us ...! */}
 
       <section
-        data-aos="zoom-out-down"
         className="conectUs"
         id="contact-section"
         style={
@@ -410,12 +409,14 @@ const Home = () => {
       >
         <div id="contact-container">
           {isPars ? (
-            <h1 id="contact-title">تماس باما</h1>
+            <h1 data-aos="zoom-out-down" id="contact-title">تماس باما</h1>
           ) : (
-            <h1 id="contact-title">How to Connect Us</h1>
+       
+            <h1  data-aos="zoom-out-down" id="contact-title">How to Connect Us</h1>
           )}
           {isPars ? (
             <p
+              data-aos="zoom-out-down"
               id="contact-subtitle"
               style={isDark ? { color: "#fff" } : { color: "#808080" }}
             >
@@ -424,6 +425,7 @@ const Home = () => {
             </p>
           ) : (
             <p
+              data-aos="zoom-out-down"
               id="contact-subtitle"
               style={isDark ? { color: "#fff" } : { color: "#808080" }}
             >
@@ -439,6 +441,7 @@ const Home = () => {
               id="sms-link"
             >
               <div
+                data-aos="zoom-out-down"
                 className="contact-item"
                 id="sms-item"
                 style={
@@ -447,7 +450,7 @@ const Home = () => {
                     : { background: "#808080", color: "#fff" }
                 }
               >
-                <div className="contact-icon" id="sms-icon">
+                <div className="contact-icon" data-aos="zoom-out-down" id="sms-icon">
                   <svg
                     style={isDark ? { color: "#000" } : { color: "#fff" }}
                     xmlns="http://www.w3.org/2000/svg"
@@ -475,6 +478,7 @@ const Home = () => {
               id="whatsapp-link"
             >
               <div
+                data-aos="zoom-out-down"
                 className="contact-item"
                 id="whatsapp-item"
                 style={
@@ -483,7 +487,7 @@ const Home = () => {
                     : { background: "#808080", color: "#fff" }
                 }
               >
-                <div className="contact-icon" id="whatsapp-icon">
+                <div className="contact-icon" data-aos="zoom-out-down" id="whatsapp-icon">
                   <svg
                     style={isDark ? { color: "#000" } : { color: "#fff" }}
                     xmlns="http://www.w3.org/2000/svg"
