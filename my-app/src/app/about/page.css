@@ -18,5 +18,34 @@
 
 .about {
   width: 100%;
-  text-align: center;
+  /* text-align: center; */
+}
+
+.aboutPart {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 10px 0 ;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.aboutBase {
+  flex-wrap: 1;
+  width: 45%;
+  height: 500px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;  
+}
+
+.aboutBase:nth-child(1) {
+  border-radius: 15px;
+}
+
+@media(max-width: 768px) {
+  .aboutBase {
+    width: 100%;
+    height: 250px;
+    margin: 5px 0;
+  }
 }
