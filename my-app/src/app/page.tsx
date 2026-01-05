@@ -18,28 +18,34 @@ const Home = () => {
         }
       >
         <div className="personal-container">
-          <div className="personalImage"></div>
+          <div data-aos="fade-up-right" className="personalImage"></div>
 
           <div className="personalInfo">
             {isPars ? (
-              <h1 style={isDark ? { color: "#fff" } : { color: "#000" }}>
+              <h1 data-aos="fade-up-left" style={isDark ? { color: "#fff" } : { color: "#000" }}>
                 خدمات طراحی و توسئه وب سایت وب‌جن
               </h1>
             ) : (
-              <h1>Introducing My Personal Brand</h1>
+              <h1 data-aos="fade-up-left">Introducing My Personal Brand</h1>
             )}
             {isPars ? (
-              <p style={isDark ? { color: "#fff" } : { color: "#808080" }}>
+              <p data-aos="zoom-in-left" style={isDark ? { color: "#fff" } : { color: "#808080" }}>
                 به وب‌جن خوش اومدی در ادامه خدمات طراحی و توسعه انواع وب‌ سایت
                 ها به شما نشان داده میشوند
               </p>
             ) : (
-              <p style={isDark ? { color: "#fff" } : { color: "#808080" }}>
+              <p data-aos="zoom-in-left" style={isDark ? { color: "#fff" } : { color: "#808080" }}>
                 Welcome to my personal website, where I showcase my expertise,
                 services
               </p>
             )}
-            <button className="personal-btn">Get in Touch</button>
+            <button data-aos="zoom-out-right" className="personal-btn">
+              {isPars ? (
+                <h4>تماس باما</h4>
+              ) : (
+                <h4>Get in Touck</h4>
+              )}
+            </button>
 
             <div className="personal-items">
               <div
@@ -197,7 +203,13 @@ const Home = () => {
               </p>
             )}
 
-            <button className="BTN">Explore Now</button>
+            <button data-aos="zoom-in-right" className="BTN">
+              {isPars ? (
+                <h4>الان جستوجو کن</h4>
+              ) : (
+                <h4>Explore Now</h4>
+              )}
+            </button>
 
             <div className="exprinceItem">
               <div className="exprinceItamValue">
@@ -242,12 +254,13 @@ const Home = () => {
         }
       >
         {isPars ? (
-          <h1 className="chooseText">دلیل انتخاب ما</h1>
+          <h1 className="chooseText" data-aos="flip-up">دلیل انتخاب ما</h1>
         ) : (
-          <h1 className="chooseText">Why Choose Us</h1>
+          <h1 className="chooseText" data-aos="flip-up">Why Choose Us</h1>
         )}
         {isPars ? (
           <p
+            data-aos="fade-up-left"
             className="choosePar"
             style={isDark ? { color: "#fff" } : { color: "#808080" }}
           >
@@ -256,6 +269,7 @@ const Home = () => {
           </p>
         ) : (
           <p
+            data-aos="fade-up-left"
             className="choosePar"
             style={isDark ? { color: "#fff" } : { color: "#808080" }}
           >
@@ -267,6 +281,7 @@ const Home = () => {
           <div className="personalInfo">
             <div className="personal-items">
               <div
+                data-aos="zoom-in-right"
                 className="personalText"
                 style={
                   isDark
@@ -303,6 +318,7 @@ const Home = () => {
               </div>
 
               <div
+                data-aos="zoom-in-right"
                 className="personalText"
                 style={
                   isDark
@@ -340,6 +356,7 @@ const Home = () => {
               </div>
 
               <div
+                data-aos="zoom-in-right"
                 className="personalText"
                 style={
                   isDark
@@ -382,6 +399,7 @@ const Home = () => {
       {/* how to conect us ...! */}
 
       <section
+        data-aos="zoom-out-down"
         className="conectUs"
         id="contact-section"
         style={
